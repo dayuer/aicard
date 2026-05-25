@@ -1,5 +1,31 @@
 [
   {
+    "id": "ai_hallucination",
+    "title": "AI 幻觉",
+    "title_en": "AI Hallucination",
+    "category_id": "ai_practice",
+    "category_label": "AI 实践",
+    "category_icon": "🤖",
+    "scenario_label": "金句解读",
+    "palette_id": "dark_plum",
+    "page_count": 3,
+    "cover_png": "projects/ai_hallucination/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/ai_hallucination/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/ai_hallucination/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/ai_hallucination/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
     "id": "antifragile",
     "title": "反脆弱",
     "title_en": "Antifragile",
@@ -30,6 +56,264 @@
     ]
   },
   {
+    "id": "compound_thinking",
+    "title": "复利思维",
+    "title_en": "Compound Thinking",
+    "category_id": "knowledge",
+    "category_label": "知识科普",
+    "category_icon": "🔖",
+    "scenario_label": "数据",
+    "palette_id": "light_parchment",
+    "page_count": 3,
+    "cover_png": "projects/compound_thinking/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/compound_thinking/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/compound_thinking/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/compound_thinking/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "conclusion_first",
+    "title": "结论先行",
+    "title_en": "Conclusion First",
+    "category_id": "writing",
+    "category_label": "写作/表达",
+    "category_icon": "✍️",
+    "scenario_label": "框架",
+    "palette_id": "dark_navy",
+    "page_count": 4,
+    "cover_png": "projects/conclusion_first/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/conclusion_first/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/conclusion_first/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/conclusion_first/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/conclusion_first/exports/page_04.png",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "context_engineering",
+    "title": "上下文工程",
+    "title_en": "Context Engineering",
+    "category_id": "ai_practice",
+    "category_label": "AI 实践",
+    "category_icon": "🤖",
+    "scenario_label": "方法论",
+    "palette_id": "dark_slate",
+    "page_count": 5,
+    "cover_png": "projects/context_engineering/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/context_engineering/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/context_engineering/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/context_engineering/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/context_engineering/exports/page_04.png",
+        "index": 4
+      },
+      {
+        "png_url": "projects/context_engineering/exports/page_05.png",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "id": "deep_work",
+    "title": "深度工作",
+    "title_en": "Deep Work",
+    "category_id": "methodology",
+    "category_label": "方法论",
+    "category_icon": "📋",
+    "scenario_label": "清单",
+    "palette_id": "dark_navy",
+    "page_count": 3,
+    "cover_png": "projects/deep_work/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/deep_work/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/deep_work/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/deep_work/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "delete_every_word",
+    "title": "删掉每一个多余的词",
+    "title_en": "Kill Every Unnecessary Word",
+    "category_id": "writing",
+    "category_label": "写作/表达",
+    "category_icon": "✍️",
+    "scenario_label": "金句解读",
+    "palette_id": "dark_ember",
+    "page_count": 3,
+    "cover_png": "projects/delete_every_word/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/delete_every_word/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/delete_every_word/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/delete_every_word/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "deliberate_practice",
+    "title": "刻意练习",
+    "title_en": "Deliberate Practice",
+    "category_id": "learning",
+    "category_label": "学习方法",
+    "category_icon": "📚",
+    "scenario_label": "清单",
+    "palette_id": "light_linen",
+    "page_count": 3,
+    "cover_png": "projects/deliberate_practice/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/deliberate_practice/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/deliberate_practice/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/deliberate_practice/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "dichotomy_of_control",
+    "title": "控制二分法",
+    "title_en": "Dichotomy of Control",
+    "category_id": "stoicism",
+    "category_label": "斯多葛",
+    "category_icon": "🏛️",
+    "scenario_label": "金句解读",
+    "palette_id": "dark_ember",
+    "page_count": 3,
+    "cover_png": "projects/dichotomy_of_control/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/dichotomy_of_control/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/dichotomy_of_control/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/dichotomy_of_control/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "eisenhower_matrix",
+    "title": "艾森豪威尔矩阵",
+    "title_en": "Eisenhower Matrix",
+    "category_id": "efficiency",
+    "category_label": "效率",
+    "category_icon": "⚡",
+    "scenario_label": "矩阵",
+    "palette_id": "light_sand",
+    "page_count": 6,
+    "cover_png": "projects/eisenhower_matrix/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/eisenhower_matrix/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/eisenhower_matrix/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/eisenhower_matrix/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/eisenhower_matrix/exports/page_04.png",
+        "index": 4
+      },
+      {
+        "png_url": "projects/eisenhower_matrix/exports/page_05.png",
+        "index": 5
+      },
+      {
+        "png_url": "projects/eisenhower_matrix/exports/page_06.png",
+        "index": 6
+      }
+    ]
+  },
+  {
+    "id": "feynman_technique",
+    "title": "费曼学习法",
+    "title_en": "Feynman Technique",
+    "category_id": "learning",
+    "category_label": "学习方法",
+    "category_icon": "📚",
+    "scenario_label": "金句解读",
+    "palette_id": "dark_teal",
+    "page_count": 3,
+    "cover_png": "projects/feynman_technique/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/feynman_technique/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/feynman_technique/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/feynman_technique/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
     "id": "first_principles",
     "title": "第一性原理",
     "title_en": "First Principles Thinking",
@@ -51,6 +335,32 @@
       },
       {
         "png_url": "projects/first_principles/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "flow_state",
+    "title": "心流",
+    "title_en": "Flow State",
+    "category_id": "psychology",
+    "category_label": "心理学",
+    "category_icon": "🧘",
+    "scenario_label": "金句解读",
+    "palette_id": "dark_teal",
+    "page_count": 3,
+    "cover_png": "projects/flow_state/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/flow_state/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/flow_state/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/flow_state/exports/page_03.png",
         "index": 3
       }
     ]
@@ -85,6 +395,406 @@
       },
       {
         "png_url": "projects/flywheel_effect/exports/page_05.png",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "id": "growth_mindset",
+    "title": "成长型思维",
+    "title_en": "Growth Mindset",
+    "category_id": "cognition",
+    "category_label": "认知",
+    "category_icon": "💡",
+    "scenario_label": "对比",
+    "palette_id": "light_linen",
+    "page_count": 3,
+    "cover_png": "projects/growth_mindset/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/growth_mindset/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/growth_mindset/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/growth_mindset/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "long_term_thinking",
+    "title": "长期主义",
+    "title_en": "Long-term Thinking",
+    "category_id": "cognition",
+    "category_label": "认知",
+    "category_icon": "💡",
+    "scenario_label": "对比",
+    "palette_id": "light_parchment",
+    "page_count": 3,
+    "cover_png": "projects/long_term_thinking/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/long_term_thinking/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/long_term_thinking/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/long_term_thinking/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "nvidia_fy2027_q1",
+    "title": "英伟达财报",
+    "title_en": "NVIDIA FY2027 Q1 Earnings",
+    "category_id": "finance",
+    "category_label": "财报速览",
+    "category_icon": "💰",
+    "scenario_label": "",
+    "palette_id": "dark_forest",
+    "page_count": 4,
+    "cover_png": "projects/nvidia_fy2027_q1/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/nvidia_fy2027_q1/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/nvidia_fy2027_q1/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/nvidia_fy2027_q1/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/nvidia_fy2027_q1/exports/page_04.png",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "occams_razor",
+    "title": "奥卡姆剃刀",
+    "title_en": "Occam's Razor",
+    "category_id": "mental_model",
+    "category_label": "思维模型",
+    "category_icon": "🧠",
+    "scenario_label": "要点",
+    "palette_id": "dark_amber",
+    "page_count": 3,
+    "cover_png": "projects/occams_razor/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/occams_razor/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/occams_razor/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/occams_razor/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "opportunity_cost",
+    "title": "机会成本",
+    "title_en": "Opportunity Cost",
+    "category_id": "decision",
+    "category_label": "决策",
+    "category_icon": "⚖️",
+    "scenario_label": "海报",
+    "palette_id": "dark_forest",
+    "page_count": 3,
+    "cover_png": "projects/opportunity_cost/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/opportunity_cost/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/opportunity_cost/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/opportunity_cost/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "pareto_principle",
+    "title": "二八法则",
+    "title_en": "Pareto Principle",
+    "category_id": "efficiency",
+    "category_label": "效率",
+    "category_icon": "⚡",
+    "scenario_label": "数据",
+    "palette_id": "light_sand",
+    "page_count": 3,
+    "cover_png": "projects/pareto_principle/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/pareto_principle/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/pareto_principle/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/pareto_principle/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "peak_end_rule",
+    "title": "峰终定律",
+    "title_en": "Peak-End Rule",
+    "category_id": "behavioral_econ",
+    "category_label": "行为经济学",
+    "category_icon": "🔬",
+    "scenario_label": "数据",
+    "palette_id": "dark_amber",
+    "page_count": 3,
+    "cover_png": "projects/peak_end_rule/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/peak_end_rule/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/peak_end_rule/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/peak_end_rule/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "product_market_fit",
+    "title": "产品市场契合（PMF）",
+    "title_en": "Product Market Fit",
+    "category_id": "startup",
+    "category_label": "创业",
+    "category_icon": "🚀",
+    "scenario_label": "要点",
+    "palette_id": "light_sage",
+    "page_count": 4,
+    "cover_png": "projects/product_market_fit/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/product_market_fit/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/product_market_fit/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/product_market_fit/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/product_market_fit/exports/page_04.png",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "review_four_steps",
+    "title": "复盘四步法",
+    "title_en": "Four-Step Review",
+    "category_id": "methodology",
+    "category_label": "方法论",
+    "category_icon": "📋",
+    "scenario_label": "笔记",
+    "palette_id": "dark_slate",
+    "page_count": 4,
+    "cover_png": "projects/review_four_steps/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/review_four_steps/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/review_four_steps/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/review_four_steps/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/review_four_steps/exports/page_04.png",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "scarcity_mindset",
+    "title": "稀缺心态",
+    "title_en": "Scarcity Mindset",
+    "category_id": "cognition",
+    "category_label": "认知",
+    "category_icon": "💡",
+    "scenario_label": "田野研究",
+    "palette_id": "dark_forest",
+    "page_count": 5,
+    "cover_png": "projects/scarcity_mindset/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/scarcity_mindset/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/scarcity_mindset/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/scarcity_mindset/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/scarcity_mindset/exports/page_04.png",
+        "index": 4
+      },
+      {
+        "png_url": "projects/scarcity_mindset/exports/page_05.png",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "id": "second_order_thinking",
+    "title": "二阶思维",
+    "title_en": "Second-Order Thinking",
+    "category_id": "decision",
+    "category_label": "决策",
+    "category_icon": "⚖️",
+    "scenario_label": "杂志解读",
+    "palette_id": "dark_navy",
+    "page_count": 5,
+    "cover_png": "projects/second_order_thinking/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/second_order_thinking/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/second_order_thinking/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/second_order_thinking/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/second_order_thinking/exports/page_04.png",
+        "index": 4
+      },
+      {
+        "png_url": "projects/second_order_thinking/exports/page_05.png",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "id": "start_now",
+    "title": "现在就开始",
+    "title_en": "Start Now",
+    "category_id": "action",
+    "category_label": "行动激励",
+    "category_icon": "🔥",
+    "scenario_label": "海报",
+    "palette_id": "terracotta",
+    "page_count": 3,
+    "cover_png": "projects/start_now/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/start_now/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/start_now/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/start_now/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "sunk_cost",
+    "title": "沉没成本",
+    "title_en": "Sunk Cost Fallacy",
+    "category_id": "decision",
+    "category_label": "决策",
+    "category_icon": "⚖️",
+    "scenario_label": "海报",
+    "palette_id": "dark_slate",
+    "page_count": 3,
+    "cover_png": "projects/sunk_cost/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/sunk_cost/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/sunk_cost/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/sunk_cost/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "tencent_2026q1",
+    "title": "腾讯 2026 Q1 财报",
+    "title_en": "Tencent 2026 Q1 Earnings",
+    "category_id": "finance",
+    "category_label": "财报速览",
+    "category_icon": "💰",
+    "scenario_label": "数据解读",
+    "palette_id": "dark_navy",
+    "page_count": 5,
+    "cover_png": "projects/tencent_2026q1/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/tencent_2026q1/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/tencent_2026q1/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/tencent_2026q1/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/tencent_2026q1/exports/page_04.png",
+        "index": 4
+      },
+      {
+        "png_url": "projects/tencent_2026q1/exports/page_05.png",
         "index": 5
       }
     ]
