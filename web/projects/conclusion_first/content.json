@@ -1,0 +1,56 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "结论先行",
+      "subtitle": "结论放后面，是把悬念\n留给了不该承担悬念的读者。",
+      "category_label": "写作/表达",
+      "brand_name": "AI CARD",
+      "topic_en": "Conclusion First"
+    },
+    {
+      "type": "content",
+      "nav_title": "结 论 先 行",
+      "page_type_label": "要 点",
+      "topic_en": "Conclusion First",
+      "category_label": "写作/表达",
+      "heading_lines": [
+        "结论先行的[[核心逻辑]]。"
+      ],
+      "bullet_items": [
+        "读者的注意力是稀缺资源，别让他们等",
+        "结论在前，论据才有了意义和方向",
+        "金字塔结构：结论 → 论点 → 论据",
+        "让读者随时可以「读完了」，而不是被迫读完"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "结 论 先 行",
+      "page_type_label": "要 点",
+      "topic_en": "Conclusion First",
+      "category_label": "写作/表达",
+      "heading_lines": [
+        "怎么写一篇",
+        "[[结论先行]]的文章？"
+      ],
+      "bullet_items": [
+        "第一句话就是核心观点，不铺垫",
+        "每段第一句是该段结论，其余是支撑",
+        "删掉所有「首先……其次……最后……」的铺垫套路",
+        "用标题代替过渡，让结构自己说话"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "结 论 先 行",
+      "page_type_label": "收 尾",
+      "topic_en": "Conclusion First",
+      "category_label": "写作/表达",
+      "closing_lines": [
+        "你写完了三段，",
+        "读者知道你[[要说什么]]吗？"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "type": "quote",
+      "quote_lines": [
+        "AI 不是在说谎，",
+        "它只是在[[极其自信地猜测]]。"
+      ],
+      "author": "AI 幻觉的本质",
+      "source": "模型预测下一个词，而非检索事实",
+      "topic_en": "AI Hallucination",
+      "category_label": "AI 实践"
+    },
+    {
+      "type": "content",
+      "nav_title": "A I 幻 觉",
+      "page_type_label": "要 点",
+      "topic_en": "AI Hallucination",
+      "category_label": "AI 实践",
+      "heading_lines": [
+        "幻觉为什么发生？",
+        "如何[[降低风险]]？"
+      ],
+      "bullet_items": [
+        "模型预测概率最高的词，不是「真相」",
+        "训练数据有截止，模型不知道自己不知道",
+        "置信度高不等同于准确率高，语气和事实无关",
+        "应对：让模型引用来源 / 表达不确定性",
+        "高风险场景必须人工核查，永远不要盲信"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "A I 幻 觉",
+      "page_type_label": "收 尾",
+      "topic_en": "AI Hallucination",
+      "category_label": "AI 实践",
+      "closing_lines": [
+        "你用 AI 的方式，",
+        "是[[验证者]]还是传声筒？"
+      ]
+    }
+  ]
+}

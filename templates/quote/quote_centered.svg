@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AI Card 金句模板 — quote_centered
+  规格：1080 × 1440 px（3:4 竖版）
+  
+  占位符：
+    {{ texture }}        — 三层纹理
+    {{ fg_color }}        — 前景色
+    {{ accent_color }}    — 强调色
+    {{ muted_color }}     — 辅助色
+    {{ quote_text }}      — 金句主体文字
+    {{ quote_source }}    — 金句出处（人名 / 书名）
+    {{ category_label }}  — 分类标签
+    {{ scenario_label }}  — 场景标签
+    {{ brand_name }}      — 品牌名
+    {{ page_number }}     — 页码
+    {{ total_pages }}     — 总页数
+    {{ title_font }}      — 标题字体族
+    {{ body_font }}       — 正文字体族
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <!-- ===== 背景三层纹理 ===== -->
+  {{ texture }}
+
+  <!-- ===== 巨型引号装饰 ===== -->
+  <text x="100" y="460"
+        font-family="{{ title_font }}"
+        font-size="440" font-weight="700"
+        fill="{{ accent_color }}" opacity="0.18">"</text>
+
+  <!-- ===== 分类 + 标签行 ===== -->
+  <text x="120" y="340"
+        font-family="{{ body_font }}"
+        font-size="27" font-weight="600"
+        fill="{{ muted_color }}"
+        letter-spacing="0.32em">{{ category_label }}  ·  {{ scenario_label }}</text>
+
+  <!-- ===== 金句主体 ===== -->
+  <foreignObject x="120" y="520" width="840" height="520">
+    <div xmlns="http://www.w3.org/1999/xhtml"
+         style="font-family: {{ title_font }};
+                font-size: 74px;
+                font-weight: 500;
+                line-height: 1.62;
+                color: {{ fg_color }};
+                letter-spacing: 0.02em;">{{ quote_text }}</div>
+  </foreignObject>
+
+  <!-- ===== 金句分割线 ===== -->
+  <rect x="120" y="1080" width="72" height="6" rx="3"
+        fill="{{ accent_color }}"/>
+
+  <!-- ===== 出处署名 ===== -->
+  <text x="120" y="1140"
+        font-family="{{ body_font }}"
+        font-size="34" font-weight="400"
+        fill="{{ muted_color }}"
+        letter-spacing="0.06em">— {{ quote_source }}</text>
+
+  <!-- ===== 底部品牌行 ===== -->
+  <g>
+    <circle cx="129" cy="1370" r="4.5" fill="{{ accent_color }}"/>
+    <text x="148" y="1377"
+          font-family="{{ body_font }}"
+          font-size="21" font-weight="600"
+          fill="{{ muted_color }}"
+          letter-spacing="0.2em">{{ brand_name }}</text>
+    <text x="960" y="1377"
+          font-family="{{ body_font }}"
+          font-size="21" font-weight="600"
+          fill="{{ muted_color }}"
+          text-anchor="end"
+          font-variant-numeric="tabular-nums">{{ page_number }} / {{ total_pages }}</text>
+  </g>
+</svg>

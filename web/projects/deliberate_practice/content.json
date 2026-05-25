@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "刻意练习",
+      "subtitle": "练了不一定进步 ——\n只有刻意练习的人，才能真正变好。",
+      "category_label": "学习方法",
+      "brand_name": "AI CARD",
+      "topic_en": "Deliberate Practice"
+    },
+    {
+      "type": "content",
+      "nav_title": "刻 意 练 习",
+      "page_type_label": "要 点",
+      "topic_en": "Deliberate Practice",
+      "category_label": "学习方法",
+      "heading_lines": [
+        "刻意练习的[[四个关键]]。"
+      ],
+      "bullet_items": [
+        "针对弱点：专门练你还不会的，不是你擅长的",
+        "即时反馈：每次练习后必须知道对错和原因",
+        "专注投入：心不在焉的重复，没有学习效果",
+        "持续拉伸：难度刚好超出舒适区一点点"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "刻 意 练 习",
+      "page_type_label": "收 尾",
+      "topic_en": "Deliberate Practice",
+      "category_label": "学习方法",
+      "closing_lines": [
+        "你练习的，",
+        "是[[你会的]]，还是你不会的？"
+      ]
+    }
+  ]
+}

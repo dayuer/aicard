@@ -1,0 +1,73 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "稀缺心态",
+      "subtitle": "穷是一种资源，也是一种陷阱 ——\n匮乏感会劫持你的大脑。",
+      "category_label": "认知科学",
+      "brand_name": "AI CARD",
+      "topic_en": "Scarcity Mindset"
+    },
+    {
+      "type": "content",
+      "nav_title": "稀 缺 心 态",
+      "page_type_label": "要 点",
+      "topic_en": "Scarcity Mindset",
+      "category_label": "认知科学",
+      "heading_lines": [
+        "稀缺如何",
+        "[[扭曲]]你的决策？"
+      ],
+      "bullet_items": [
+        "匮乏感让大脑自动聚焦「当下紧迫」",
+        "忽略长远，短视成为生存本能",
+        "穷人借高利贷，忙人接低价活，本质一样",
+        "稀缺制造稀缺：陷阱会自我强化"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "稀 缺 心 态",
+      "page_type_label": "要 点",
+      "topic_en": "Scarcity Mindset",
+      "category_label": "认知科学",
+      "heading_lines": [
+        "[[隧道视野]]：",
+        "只看看得见的那一块"
+      ],
+      "bullet_items": [
+        "隧道视野让你在小事上超高效",
+        "代价是：隧道外的机会全部消失",
+        "节食者只想食物，穷人只看账单",
+        "聚焦是礼物，也是诅咒"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "稀 缺 心 态",
+      "page_type_label": "要 点",
+      "topic_en": "Scarcity Mindset",
+      "category_label": "认知科学",
+      "heading_lines": [
+        "[[带宽]]：",
+        "认知资源也会被透支"
+      ],
+      "bullet_items": [
+        "稀缺会消耗「心理带宽」，就像手机内存被占满",
+        "带宽不足时，智商和自控力同步下降",
+        "不是人不努力，是认知资源已被稀缺霸占",
+        "解法不是「努力」，是先释放带宽"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "稀 缺 心 态",
+      "page_type_label": "收 尾",
+      "topic_en": "Scarcity Mindset",
+      "closing_lines": [
+        "你的「忙」和「穷」，",
+        "有多少是[[大脑]]制造的幻觉？"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "type": "quote",
+      "quote_lines": [
+        "心流的条件：任务[[难度]]",
+        "刚好高过你的技能边界。"
+      ],
+      "author": "米哈里·契克森米哈伊",
+      "source": "心理学家 / 《心流》作者",
+      "topic_en": "Flow State",
+      "category_label": "心理学"
+    },
+    {
+      "type": "content",
+      "nav_title": "心 流",
+      "page_type_label": "要 点",
+      "topic_en": "Flow State",
+      "category_label": "心理学",
+      "heading_lines": [
+        "如何[[进入心流]]？"
+      ],
+      "bullet_items": [
+        "消除外部干扰，给大脑一个封闭的容器",
+        "设定具体目标，让注意力有锚点",
+        "任务难度在 10%–20% 的拉伸区间内",
+        "入口仪式：固定的时间、地点和启动动作",
+        "心流不等待，行动先于状态"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "心 流",
+      "page_type_label": "收 尾",
+      "topic_en": "Flow State",
+      "category_label": "心理学",
+      "closing_lines": [
+        "上一次忘记时间，",
+        "你在做[[什么]]？"
+      ]
+    }
+  ]
+}

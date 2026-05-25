@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "二八法则",
+      "subtitle": "80% 的结果来自 20% 的输入 ——\n你真正重要的事，就那几件。",
+      "category_label": "效率",
+      "brand_name": "AI CARD",
+      "topic_en": "Pareto Principle"
+    },
+    {
+      "type": "data",
+      "nav_title": "二 八 法 则",
+      "page_type_label": "数 据",
+      "topic_en": "Pareto Principle",
+      "category_label": "效率",
+      "heading": "20% 在哪里？",
+      "data_items": [
+        {
+          "value": "20%",
+          "label": "的客户贡献",
+          "desc": "约 80% 的企业营业收入（经典商业验证）"
+        },
+        {
+          "value": "80%",
+          "label": "的软件 Bug",
+          "desc": "来自约 20% 的模块（Microsoft 内部研究）"
+        },
+        {
+          "value": "1%",
+          "label": "的内容创作者",
+          "desc": "产出约 50% 以上的互联网流量内容"
+        },
+        {
+          "value": "20%",
+          "label": "的任务",
+          "desc": "产生 80% 的工作价值，剩下都是填充"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "二 八 法 则",
+      "page_type_label": "收 尾",
+      "topic_en": "Pareto Principle",
+      "category_label": "效率",
+      "closing_lines": [
+        "你忙的那 80%，",
+        "产出了多少[[真正的结果]]？"
+      ]
+    }
+  ]
+}

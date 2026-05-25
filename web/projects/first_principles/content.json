@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "第一性原理",
+      "subtitle": "别在别人的框里改改 ——\n回到根本，重新推理一遍。",
+      "category_label": "思维模型",
+      "brand_name": "AI CARD",
+      "topic_en": "First Principles Thinking"
+    },
+    {
+      "type": "content",
+      "nav_title": "第 一 性 原 理",
+      "page_type_label": "要 点",
+      "topic_en": "First Principles Thinking",
+      "category_label": "思维模型",
+      "heading_lines": [
+        "回到根本的",
+        "[[三个动作]]"
+      ],
+      "bullet_items": [
+        "把问题拆解到不能再拆的基本事实",
+        "质疑每一个「本来就该如此」",
+        "从地基重新搭，而不是复制现成方案"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "第 一 性 原 理",
+      "page_type_label": "收 尾",
+      "topic_en": "First Principles Thinking",
+      "closing_lines": [
+        "别问「别人怎么做」，",
+        "问「[[事实是什么]]」。"
+      ]
+    }
+  ]
+}

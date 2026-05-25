@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "奥卡姆剃刀",
+      "subtitle": "能少就少，是最难修炼的能力 ——\n剃刀不是偷懒，是认知的精准。",
+      "category_label": "思维模型",
+      "brand_name": "AI CARD",
+      "topic_en": "Occam's Razor"
+    },
+    {
+      "type": "content",
+      "nav_title": "奥 卡 姆 剃 刀",
+      "page_type_label": "要 点",
+      "topic_en": "Occam's Razor",
+      "category_label": "思维模型",
+      "heading_lines": [
+        "奥卡姆剃刀的",
+        "[[四个实践场景]]。"
+      ],
+      "bullet_items": [
+        "解释问题时：最简单的解释，优先验证",
+        "产品设计时：先砍功能，再谈迭代",
+        "组织管理时：流程越短，执行越稳",
+        "写作表达时：删掉每一个不必要的词"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "奥 卡 姆 剃 刀",
+      "page_type_label": "收 尾",
+      "topic_en": "Occam's Razor",
+      "category_label": "思维模型",
+      "closing_lines": [
+        "你的方案，",
+        "能再[[简单]]一点吗？"
+      ]
+    }
+  ]
+}

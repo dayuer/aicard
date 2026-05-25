@@ -1,0 +1,57 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "产品市场契合",
+      "subtitle": "拼命发力不是 PMF ——\nPMF 是市场拉着你跑，不是你推着市场走。",
+      "category_label": "创业",
+      "brand_name": "AI CARD",
+      "topic_en": "Product Market Fit"
+    },
+    {
+      "type": "content",
+      "nav_title": "产 品 市 场 契 合",
+      "page_type_label": "要 点",
+      "topic_en": "Product Market Fit",
+      "category_label": "创业",
+      "heading_lines": [
+        "什么是天然的",
+        "[[PMF 信号]]？"
+      ],
+      "bullet_items": [
+        "用户不请自来，增长无需强推",
+        "留存率异常高，用户用了还想用",
+        "用户口碑自发传播，你没花多少推广费",
+        "拿走产品，用户会真的抱怨",
+        "团队根本跟不上需求的增速"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "产 品 市 场 契 合",
+      "page_type_label": "要 点",
+      "topic_en": "Product Market Fit",
+      "category_label": "创业",
+      "heading_lines": [
+        "如何[[找到]] PMF？"
+      ],
+      "bullet_items": [
+        "先找到真实痛点，而不是假设的需求",
+        "聚焦一个极小但极痛的人群",
+        "快速迭代，用数据替代直觉",
+        "听抱怨比听赞美更有价值"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "产 品 市 场 契 合",
+      "page_type_label": "收 尾",
+      "topic_en": "Product Market Fit",
+      "category_label": "创业",
+      "closing_lines": [
+        "你是在努力推销，",
+        "还是[[根本停不下来]]？"
+      ]
+    }
+  ]
+}

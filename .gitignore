@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# 构建输出（按需重新生成）
+web/projects/*/svg_output/
+web/projects/*/exports/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# 凭证（包含微信 appid/secret）
+.env
+
+# 日志
+*.log
+ERROR.log
+
+# Agent 工作文件（非项目源码）
+.claude/
+progress.md
+task_plan.md
+tasks/

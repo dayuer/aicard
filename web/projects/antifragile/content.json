@@ -1,0 +1,56 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "反脆弱",
+      "subtitle": "压力是礼物，不是惩罚 ——\n被打击之后变得更强，这才叫赢。",
+      "category_label": "思维模型",
+      "brand_name": "AI CARD",
+      "topic_en": "Antifragile"
+    },
+    {
+      "type": "content",
+      "nav_title": "反 脆 弱",
+      "page_type_label": "要 点",
+      "topic_en": "Antifragile",
+      "category_label": "思维模型",
+      "heading_lines": [
+        "三阶进化：",
+        "脆弱→坚韧→[[反脆弱]]"
+      ],
+      "bullet_items": [
+        "脆弱者：一遇压力就破碎，期望平静",
+        "坚韧者：扛住冲击，原地不动",
+        "反脆弱者：因混乱而获益，越乱越强",
+        "系统压力是信息，不是需要消除的噪音"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "反 脆 弱",
+      "page_type_label": "要 点",
+      "topic_en": "Antifragile",
+      "category_label": "思维模型",
+      "heading_lines": [
+        "怎么在生活中",
+        "[[实践]]反脆弱？"
+      ],
+      "bullet_items": [
+        "主动暴露在小风险里，积累抗压经验",
+        "保留冗余和备份，宁可低效也要灵活",
+        "用「杠铃策略」：极保守 + 极激进，砍掉中间",
+        "把失败视为校准信号，而非结果终点"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "反 脆 弱",
+      "page_type_label": "收 尾",
+      "topic_en": "Antifragile",
+      "closing_lines": [
+        "你在躲避压力，",
+        "还是用压力[[锻造]]自己？"
+      ]
+    }
+  ]
+}

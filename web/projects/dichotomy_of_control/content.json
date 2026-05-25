@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "type": "quote",
+      "quote_lines": [
+        "有些事[[在你掌控之内]]，",
+        "有些事不在。",
+        "把两者分清楚，",
+        "才是自由的开始。"
+      ],
+      "author": "爱比克泰德",
+      "source": "《手册》·斯多葛哲学家",
+      "topic_en": "Dichotomy of Control",
+      "category_label": "斯多葛主义"
+    },
+    {
+      "type": "content",
+      "nav_title": "控 制 二 分 法",
+      "page_type_label": "要 点",
+      "topic_en": "Dichotomy of Control",
+      "category_label": "斯多葛主义",
+      "heading_lines": [
+        "掌控圈 vs",
+        "[[影响圈]]，你在哪边？"
+      ],
+      "bullet_items": [
+        "在你掌控内：想法、判断、行动、态度",
+        "不在你掌控内：他人看法、结果、天气、过去",
+        "把精力倒进「不可控」= 自愿焦虑",
+        "关注你能做什么，放下你不能改的"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "控 制 二 分 法",
+      "page_type_label": "收 尾",
+      "topic_en": "Dichotomy of Control",
+      "closing_lines": [
+        "你今天消耗的精力，",
+        "有多少花在了",
+        "[[无法控制]]的事上？"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "深度工作",
+      "subtitle": "刷手机的你，和深度工作的你，\n不是同一个人。",
+      "category_label": "方法论",
+      "brand_name": "AI CARD",
+      "topic_en": "Deep Work"
+    },
+    {
+      "type": "content",
+      "nav_title": "深 度 工 作",
+      "page_type_label": "要 点",
+      "topic_en": "Deep Work",
+      "category_label": "方法论",
+      "heading_lines": [
+        "深度工作的",
+        "[[四条原则]]"
+      ],
+      "bullet_items": [
+        "工作要深：屏蔽干扰，进入心流状态",
+        "拥抱无聊：训练大脑抵抗分心的能力",
+        "远离社交媒体：评估它的真实价值",
+        "清空浅层工作：批量处理，压缩碎片"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "深 度 工 作",
+      "page_type_label": "收 尾",
+      "topic_en": "Deep Work",
+      "closing_lines": [
+        "你上一次[[专注两小时]]，",
+        "是什么时候？"
+      ]
+    }
+  ]
+}

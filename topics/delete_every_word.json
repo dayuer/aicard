@@ -1,0 +1,8 @@
+{
+  "category_id": "writing",
+  "scenario_id": "quote",
+  "topic": "删掉每一个多余的词",
+  "id": "delete_every_word",
+  "topic_en": "Kill Every Unnecessary Word",
+  "palette_id": "dark_ember"
+}

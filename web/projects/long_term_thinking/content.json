@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "长期主义",
+      "subtitle": "寒山不改色，写到底就是长期主义 ——\n看得远的人，不在乎短期的风浪。",
+      "category_label": "认知",
+      "brand_name": "AI CARD",
+      "topic_en": "Long-term Thinking"
+    },
+    {
+      "type": "data",
+      "nav_title": "长 期 主 义",
+      "page_type_label": "数 据",
+      "topic_en": "Long-term Thinking",
+      "category_label": "认知",
+      "heading": "短期思维 vs 长期思维",
+      "data_items": [
+        {
+          "value": "季度",
+          "label": "短期：追逐季度业绩",
+          "desc": "长期：构建复利增长的护城河"
+        },
+        {
+          "value": "10x",
+          "label": "坚持 10 年的复利效应",
+          "desc": "每年提升 10% 的能力，10 年后是 2.6 倍"
+        },
+        {
+          "value": "3年",
+          "label": "短期主义的平均决策眼界",
+          "desc": "长期主义者平均看 10 年以上"
+        },
+        {
+          "value": "72%",
+          "label": "短视决策比例",
+          "desc": "麦肯锡调研：近 3/4 的高管被季报绑架"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "长 期 主 义",
+      "page_type_label": "收 尾",
+      "topic_en": "Long-term Thinking",
+      "category_label": "认知",
+      "closing_lines": [
+        "你今天的选择，",
+        "[[十年后]]你还认得出来吗？"
+      ]
+    }
+  ]
+}

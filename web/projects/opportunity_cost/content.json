@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "type": "poster",
+      "headline_lines": [
+        "每一个「是」，",
+        "都是一个「[[不]]」。"
+      ],
+      "subline": "你选择做一件事，就是选择放弃另一件事。机会成本，从不缺席。",
+      "cta": "想清楚你在放弃什么",
+      "topic_en": "Opportunity Cost",
+      "category_label": "决策"
+    },
+    {
+      "type": "poster",
+      "headline_lines": [
+        "你正在选择",
+        "[[第二好]]。"
+      ],
+      "subline": "当你说「是」的瞬间，你最好的选择已经被你放弃了。",
+      "cta": "最好的选项，值得你认真取舍",
+      "topic_en": "Opportunity Cost",
+      "category_label": "决策"
+    },
+    {
+      "type": "closing",
+      "nav_title": "机 会 成 本",
+      "page_type_label": "收 尾",
+      "topic_en": "Opportunity Cost",
+      "category_label": "决策",
+      "closing_lines": [
+        "你知道你的「是」，",
+        "[[放弃了]]什么吗？"
+      ]
+    }
+  ]
+}

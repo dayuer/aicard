@@ -1,0 +1,75 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "上下文工程",
+      "subtitle": "你的 Prompt 不值得新撰写 ——\n真正的功夫，在喂进去的那堆信息里。",
+      "category_label": "AI 实践",
+      "brand_name": "AI CARD",
+      "topic_en": "Context Engineering"
+    },
+    {
+      "type": "content",
+      "nav_title": "上 下 文 工 程",
+      "page_type_label": "要 点",
+      "topic_en": "Context Engineering",
+      "category_label": "AI 实践",
+      "heading_lines": [
+        "什么是上下文工程，",
+        "为什么它比",
+        "[[Prompt]]更重要？"
+      ],
+      "bullet_items": [
+        "上下文 = 模型决策时看到的全部信息",
+        "Prompt 只是冰山一角，上下文是整座冰山",
+        "信息质量决定输出上限，再好的模型喂垃圾也输出垃圾",
+        "上下文工程：系统地设计、组织、过滤输入信息的能力"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "上 下 文 工 程",
+      "page_type_label": "要 点",
+      "topic_en": "Context Engineering",
+      "category_label": "AI 实践",
+      "heading_lines": [
+        "优秀上下文的[[五个要素]]。"
+      ],
+      "bullet_items": [
+        "目标清晰：一句话说清楚你要什么",
+        "背景完整：提供模型不可能自己知道的信息",
+        "格式约定：明确输出结构，减少二次加工",
+        "约束边界：告诉模型不要做什么",
+        "示例锚定：一个好例子胜过三段描述"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "上 下 文 工 程",
+      "page_type_label": "要 点",
+      "topic_en": "Context Engineering",
+      "category_label": "AI 实践",
+      "heading_lines": [
+        "常见上下文错误，",
+        "以及怎么[[改掉]]。"
+      ],
+      "bullet_items": [
+        "太模糊 → 加一句「具体来说是…」",
+        "信息过载 → 只保留和任务直接相关的",
+        "缺乏角色定位 → 告诉模型它是谁，在什么场景",
+        "没有反例 → 给出「不要这样做」的示范"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "上 下 文 工 程",
+      "page_type_label": "收 尾",
+      "topic_en": "Context Engineering",
+      "category_label": "AI 实践",
+      "closing_lines": [
+        "你优化的是措辞，",
+        "还是[[喂进去的那一切]]？"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ width }}" height="{{ height }}"
+     viewBox="0 0 {{ width }} {{ height }}">
+  {{ texture }}
+
+  <!-- ═══ 顶部导航条（§4 宪法） ═══ -->
+  <!-- 左侧：前导横线 + 主题名 -->
+  <line x1="72" y1="92" x2="108" y2="92"
+        stroke="{{ palette.accent }}" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="98"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}" letter-spacing=".1em">
+    {{ nav_title }}
+  </text>
+  <!-- 右侧：页面类型标签 -->
+  <text x="{{ width - 72 }}" y="98"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="400"
+        fill="{{ palette.muted }}" text-anchor="end" letter-spacing=".1em">
+    {{ page_type_label }}
+  </text>
+
+  <!-- ═══ 标题区 ═══ -->
+  <text x="72" y="240"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ typo.quote_size }}" font-weight="700"
+        fill="{{ palette.foreground }}" letter-spacing="-.01em">
+    {{ heading }}
+  </text>
+
+  <!-- 琥珀色分割线 -->
+  <rect x="72" y="272" width="72" height="6" rx="3" fill="{{ palette.accent }}"/>
+
+  <!-- ═══ 数据面板：每项占据一个卡格，2列布局 ═══ -->
+  {% set total_items = data_items|length %}
+  {% for item in data_items %}
+  {% set col = loop.index0 % 2 %}
+  {% set row = loop.index0 // 2 %}
+  {% set x_off = 70 + col * 516 %}
+
+  {# 自适应纵向排版偏移，拉开间距消除拥挤 #}
+  {% if total_items <= 2 %}
+    {% set y_off = 580 %}
+  {% elif total_items <= 4 %}
+    {% set y_off = 470 + row * 340 %}
+  {% else %}
+    {% set y_off = 390 + row * 280 %}
+  {% endif %}
+
+  <!-- 数据卡背景底色 (磨林微光质感提升) -->
+  <rect x="{{ x_off - 16 }}" y="{{ y_off - 80 }}"
+        width="456" height="240"
+        fill="{{ palette.accent }}" opacity="0.04" rx="12"/>
+
+  <!-- 精致磨砂极细描边 -->
+  <rect x="{{ x_off - 16 }}" y="{{ y_off - 80 }}"
+        width="456" height="240"
+        fill="none" stroke="{{ palette.accent }}" stroke-width="1.5" stroke-opacity="0.15" rx="12"/>
+
+  <!-- 琥珀色左侧精致修饰线 -->
+  <rect x="{{ x_off - 16 }}" y="{{ y_off - 48 }}"
+        width="3" height="176"
+        fill="{{ palette.accent }}" opacity="0.8" rx="1.5"/>
+
+  <!-- 数据主值（大字） -->
+  {% if item.val_number %}
+  <text x="{{ x_off + 20 }}" y="{{ y_off - 4 }}"
+        font-family="{{ typo.body_family }}"
+        font-weight="700"
+        fill="{{ palette.accent }}">
+    <tspan font-size="90" font-variant-numeric="lining-nums">{{ item.val_number }}</tspan>
+    {% if item.val_unit %}
+    <tspan font-size="52" font-weight="600" dx="{{ item.val_dx|default(4) }}" dy="{{ item.val_dy|default(-6) }}">{{ item.val_unit }}</tspan>
+    {% endif %}
+  </text>
+  {% else %}
+  <text x="{{ x_off + 20 }}" y="{{ y_off - 4 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="80" font-weight="700"
+        fill="{{ palette.accent }}">
+    {{ item.value }}
+  </text>
+  {% endif %}
+
+  <!-- 数据标签 -->
+  <text x="{{ x_off + 20 }}" y="{{ y_off + 44 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="28" font-weight="600"
+        fill="{{ palette.foreground }}">
+    {{ item.label }}
+  </text>
+
+
+
+  <!-- 数据说明（若有） -->
+  {% if item.desc %}
+  <text x="{{ x_off + 20 }}" y="{{ y_off + 84 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="24" font-weight="400"
+        fill="{{ palette.muted }}">
+    {{ item.desc }}
+  </text>
+  {% endif %}
+
+  {% endfor %}
+
+  {% include '_footer.svg.j2' %}
+</svg>

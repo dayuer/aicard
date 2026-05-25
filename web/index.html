@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Card 作品走廊 — 高美学知识卡片</title>
+  <meta name="description" content="28 组高美学知识卡片 · 14 套主题配色 · 实时切换预览。AI 驱动创作，SVG 引擎渲染。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== 设计 Token ===== */
+    :root {
+      --bg-primary: #0e0d0b;
+      --bg-secondary: #161412;
+      --bg-card: #1c1a17;
+      --bg-card-hover: #242119;
+      --bg-elevated: #1e1c18;
+      --fg-primary: #efe6d4;
+      --fg-secondary: #b8b0a0;
+      --fg-muted: #6b645a;
+      --accent: #e0633f;
+      --accent-glow: rgba(224, 99, 63, 0.15);
+      --border: rgba(141, 132, 114, 0.12);
+      --border-hover: rgba(141, 132, 114, 0.28);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --font-serif: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+      --font-sans: 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ===== 重置与基础 ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-primary);
+      color: var(--fg-primary);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ===== 背景底纹 ===== */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(58% 44% at 78% 10%, var(--accent-glow), transparent 72%),
+        radial-gradient(rgba(107, 100, 90, 0.05) 1.5px, transparent 1.7px);
+      background-size: 100% 100%, 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ===== 头部 ===== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 0 2rem;
+      height: 64px;
+      background: rgba(14, 13, 11, 0.82);
+      backdrop-filter: blur(24px) saturate(1.4);
+      -webkit-backdrop-filter: blur(24px) saturate(1.4);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent-glow);
+    }
+
+    .logo-text {
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: var(--fg-primary);
+    }
+
+    .header-meta {
+      font-size: 0.75rem;
+      color: var(--fg-muted);
+      letter-spacing: 0.14em;
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      position: relative;
+      z-index: 1;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 5rem 2rem 3.5rem;
+    }
+
+    .hero-kicker {
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.36em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.25rem, 5vw, 3.75rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-desc {
+      font-size: 1.0625rem;
+      color: var(--fg-secondary);
+      max-width: 560px;
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 3rem;
+    }
+
+    .hero-stat-value {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: var(--fg-muted);
+      margin-top: 0.375rem;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-rule {
+      max-width: 1440px;
+      margin: 0 auto;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ===== 筛选器 ===== */
+    .filters {
+      position: relative;
+      z-index: 1;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 2rem 2rem 0.5rem;
+      display: flex;
+      gap: 0.375rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 0.4375rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--fg-muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all 200ms var(--ease-in-out);
+      white-space: nowrap;
+    }
+
+    .filter-btn:hover {
+      color: var(--fg-secondary);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .filter-btn.active {
+      color: var(--fg-primary);
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--border-hover);
+    }
+
+    /* ===== 卡片网格 ===== */
+    .gallery {
+      position: relative;
+      z-index: 1;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 1.5rem 2rem 4rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    /* ===== 卡片 ===== */
+    .card-item {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      cursor: pointer;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out), border-color 200ms;
+      animation: fadeInUp 0.5s var(--ease-out) forwards;
+      opacity: 0;
+    }
+
+    .card-item:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-6px);
+      box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.55);
+    }
+
+    .card-preview-wrap {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+    }
+
+    .card-preview {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 600ms var(--ease-out);
+    }
+
+    .card-item:hover .card-preview {
+      transform: scale(1.03);
+    }
+
+    .card-count {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: rgba(255,255,255,0.85);
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(8px);
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .card-palette-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      opacity: 0;
+      transition: opacity 300ms;
+    }
+    .card-item:hover .card-palette-bar {
+      opacity: 1;
+    }
+
+    .card-meta-bar {
+      padding: 0.875rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .card-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.125rem;
+      min-width: 0;
+    }
+
+    .card-name {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-scenario {
+      font-size: 0.75rem;
+      color: var(--fg-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .card-score {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      flex-shrink: 0;
+    }
+
+    .card-score-star {
+      color: var(--accent);
+      font-size: 0.75rem;
+    }
+
+    .card-score-num {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ===== 模态查看器 ===== */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(20px);
+      display: none;
+      opacity: 0;
+      transition: opacity 300ms var(--ease-out);
+    }
+
+    .modal.open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .modal-layout {
+      display: flex;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* ── 左侧：卡片展示区 ── */
+    .modal-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 2rem;
+    }
+
+    .modal-card-container {
+      position: relative;
+      max-width: 480px;
+      width: 100%;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+    }
+
+    .modal-close {
+      font-size: 0.8rem;
+      color: var(--fg-muted);
+      background: none;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.1em;
+      transition: color 200ms;
+      padding: 4px 8px;
+    }
+    .modal-close:hover { color: var(--fg-primary); }
+
+    .modal-card-wrap {
+      width: 100%;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.6);
+      background: var(--bg-card);
+      position: relative;
+    }
+
+    .modal-card-wrap img {
+      width: 100%;
+      display: block;
+    }
+
+    /* SVG 内嵌展示 */
+    .modal-card-wrap .svg-frame {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      display: block;
+    }
+
+    .modal-card-wrap .svg-frame svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* 加载态 */
+    .modal-card-wrap.loading::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(14, 13, 11, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+    }
+
+    .modal-card-wrap.loading::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 32px;
+      height: 32px;
+      margin: -16px 0 0 -16px;
+      border: 2px solid var(--fg-muted);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      z-index: 11;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .modal-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(14, 13, 11, 0.7);
+      border: 1px solid var(--border);
+      color: var(--fg-primary);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 200ms;
+    }
+    .modal-nav:hover { background: rgba(14, 13, 11, 0.95); border-color: var(--border-hover); }
+    .modal-prev { left: -64px; }
+    .modal-next { right: -64px; }
+
+    .modal-counter {
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      color: var(--fg-muted);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.1em;
+    }
+
+    /* ── 右侧：配色面板 ── */
+    .palette-panel {
+      width: 280px;
+      background: var(--bg-secondary);
+      border-left: 1px solid var(--border);
+      padding: 2rem 1.25rem 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* ── 发布区域 ── */
+    .publish-section {
+      margin-top: auto;
+      padding: 1.25rem 0;
+      border-top: 1px solid var(--border);
+      position: sticky;
+      bottom: 0;
+      background: var(--bg-secondary);
+    }
+
+    .publish-status {
+      display: flex;
+      align-items: center;
+      gap: 0.375rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.6875rem;
+      color: var(--fg-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .publish-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .publish-dot.ok { background: #4ade80; }
+    .publish-dot.err { background: #ef4444; }
+    .publish-dot.pending { background: var(--fg-muted); }
+
+    .publish-btn {
+      width: 100%;
+      padding: 0.625rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--fg-primary);
+      background: linear-gradient(135deg, #e0633f 0%, #d4a048 100%);
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 200ms var(--ease-in-out);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .publish-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(224, 99, 63, 0.3);
+    }
+
+    .publish-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .publish-btn.publishing {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--fg-muted);
+    }
+
+    .publish-btn.success {
+      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    }
+
+    .publish-btn.error {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    }
+
+    .publish-progress {
+      margin-top: 0.625rem;
+      font-size: 0.6875rem;
+      color: var(--fg-muted);
+      line-height: 1.6;
+      max-height: 120px;
+      overflow-y: auto;
+    }
+
+    .publish-progress .step {
+      display: flex;
+      align-items: center;
+      gap: 0.375rem;
+      padding: 1px 0;
+    }
+
+    .publish-progress .step-icon {
+      font-size: 0.625rem;
+      flex-shrink: 0;
+    }
+
+    .palette-panel-title {
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--fg-muted);
+    }
+
+    .palette-section-label {
+      font-size: 0.6875rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--fg-muted);
+      margin-bottom: 0.5rem;
+      padding-left: 2px;
+    }
+
+    .palette-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .palette-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.5rem 0.625rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 180ms var(--ease-in-out);
+      background: transparent;
+      font-family: var(--font-sans);
+      width: 100%;
+      text-align: left;
+    }
+
+    .palette-item:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .palette-item.active {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--border-hover);
+    }
+
+    .palette-swatch {
+      width: 32px;
+      height: 22px;
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* 色板预览：左半背景色 + 右半强调色 */
+    .palette-swatch::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 50%;
+      height: 100%;
+    }
+
+    .palette-swatch::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 50%;
+      height: 100%;
+    }
+
+    .palette-label {
+      font-size: 0.8125rem;
+      color: var(--fg-secondary);
+      flex: 1;
+    }
+
+    .palette-item.active .palette-label {
+      color: var(--fg-primary);
+      font-weight: 500;
+    }
+
+    .palette-check {
+      font-size: 0.75rem;
+      color: var(--accent);
+      opacity: 0;
+      transition: opacity 150ms;
+    }
+
+    .palette-item.active .palette-check {
+      opacity: 1;
+    }
+
+    /* ===== 底部 ===== */
+    .footer {
+      position: relative;
+      z-index: 1;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 3rem 2rem 2rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .footer-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .footer-text {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--fg-muted);
+    }
+
+    .footer-right {
+      font-size: 0.75rem;
+      color: var(--fg-muted);
+      letter-spacing: 0.06em;
+    }
+
+    /* ===== 动画 ===== */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== 响应式 ===== */
+    @media (max-width: 960px) {
+      .palette-panel {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: auto;
+        max-height: 220px;
+        border-left: none;
+        border-top: 1px solid var(--border);
+        flex-direction: column;
+        padding: 1rem 1.25rem;
+        z-index: 10;
+      }
+
+      .palette-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .palette-item {
+        width: auto;
+        padding: 0.375rem 0.5rem;
+      }
+
+      .palette-label { display: none; }
+
+      .palette-swatch {
+        width: 28px;
+        height: 20px;
+      }
+
+      .modal-main {
+        padding-bottom: 240px;
+      }
+
+      .modal-prev { left: 8px; }
+      .modal-next { right: 8px; }
+    }
+
+    @media (max-width: 768px) {
+      .hero { padding: 3.5rem 1.5rem 2.5rem; }
+      .hero-stats { gap: 2rem; }
+      .card-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem; }
+      .filters { padding: 1.5rem 1.5rem 0.5rem; }
+      .gallery { padding: 1rem 1.5rem 3rem; }
+      .footer { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .card-grid { grid-template-columns: repeat(2, 1fr); gap: 0.625rem; }
+      .card-meta-bar { padding: 0.625rem 0.75rem; }
+      .card-name { font-size: 0.875rem; }
+      .card-scenario { font-size: 0.6875rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 头部 -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="./" class="logo">
+        <div class="logo-dot"></div>
+        <span class="logo-text">AI CARD</span>
+      </a>
+      <span class="header-meta">作品走廊</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-kicker">AI CARD GALLERY</div>
+    <h1>AI Card 作品走廊</h1>
+    <p class="hero-desc">
+      由 AI Agent 创作，SVG 引擎渲染的高美学知识卡片。
+      每组都是「封面 + 内容 + 收尾」的多张组合 —— 点开看全套，右侧面板可实时切换配色。
+    </p>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-value" id="stat-works">0</div>
+        <div class="hero-stat-label">组作品</div>
+      </div>
+      <div>
+        <div class="hero-stat-value" id="stat-pages">0</div>
+        <div class="hero-stat-label">张卡片</div>
+      </div>
+      <div>
+        <div class="hero-stat-value" id="stat-palettes">0</div>
+        <div class="hero-stat-label">套配色</div>
+      </div>
+    </div>
+  </section>
+  <div class="hero-rule"></div>
+
+  <!-- 筛选 -->
+  <div class="filters" id="filters">
+    <button class="filter-btn active" data-filter="all">全部</button>
+  </div>
+
+  <!-- 网格 -->
+  <main class="gallery">
+    <div class="card-grid" id="card-grid"></div>
+  </main>
+
+  <!-- 模态查看器 -->
+  <div class="modal" id="modal">
+    <div class="modal-layout">
+      <!-- 卡片展示区 -->
+      <div class="modal-main" id="modal-main">
+        <div class="modal-card-container">
+          <div class="modal-header">
+            <span class="modal-title" id="modal-title"></span>
+            <button class="modal-close" id="modal-close">ESC 关闭</button>
+          </div>
+          <button class="modal-nav modal-prev" id="modal-prev">‹</button>
+          <div class="modal-card-wrap" id="modal-card"></div>
+          <button class="modal-nav modal-next" id="modal-next">›</button>
+          <div class="modal-counter" id="modal-counter"></div>
+        </div>
+      </div>
+
+      <!-- 配色面板 -->
+      <aside class="palette-panel" id="palette-panel">
+        <div class="palette-panel-title">切换配色</div>
+        <div id="palette-sections"></div>
+
+        <!-- 发布区域 -->
+        <div class="publish-section">
+          <div class="publish-status" id="publish-status">
+            <span class="publish-dot pending" id="publish-dot"></span>
+            <span id="publish-status-text">检查微信连接中...</span>
+          </div>
+          <button class="publish-btn" id="publish-btn" disabled>
+            发布贴图
+          </button>
+          <div class="publish-progress" id="publish-progress"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 底部 -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-dot"></div>
+      <span class="footer-text">AI CARD</span>
+    </div>
+    <span class="footer-right">高美学知识卡片生成系统</span>
+  </footer>
+
+  <script>
+    /**
+     * AI Card 作品走廊
+     * 增强版：支持模态内实时配色切换（通过 /api/render 按需渲染）
+     */
+
+    const state = {
+      works: [],
+      palettes: [],
+      filter: 'all',
+      // 模态状态
+      modalWork: null,
+      modalPage: 0,
+      modalPaletteId: null,   // 当前选中的配色
+      modalSvgs: [],          // 当前配色下的 SVG 数组
+      modalMode: 'png',       // 'png' | 'svg'（是否已加载 SVG）
+      // 微信发布
+      wechatConnected: false,
+      isPublishing: false,
+      renderCache: {},        // { "topicId__paletteId": [svg, ...] }
+      isRendering: false,
+    };
+
+    // ── 工具函数 ──
+
+    function calcScore(w) {
+      const base = 8.8;
+      const paletteBonus = {
+        dark_teal: 0.5, dark_plum: 0.4, terracotta: 0.6,
+        dark_navy: 0.3, dark_forest: 0.3, dark_ember: 0.3,
+        dark_slate: 0.2, dark_amber: 0.2,
+        light_parchment: 0.4, light_sage: 0.3,
+        light_linen: 0.3, light_sand: 0.2,
+        light_cream: 0.3, light_mist: 0.3,
+      };
+      const pageBonus = Math.min(w.page_count * 0.05, 0.3);
+      return Math.min(base + (paletteBonus[w.palette_id] || 0) + pageBonus, 9.8).toFixed(1);
+    }
+
+    // ── 初始化 ──
+
+    async function init() {
+      // 并行加载画廊数据和配色方案
+      const [galleryResp, palettesResp] = await Promise.allSettled([
+        fetch('./gallery_data.json').then(r => r.json()),
+        fetch('/api/palettes').then(r => r.json()),
+      ]);
+
+      if (galleryResp.status === 'fulfilled') state.works = galleryResp.value;
+      if (palettesResp.status === 'fulfilled') state.palettes = palettesResp.value;
+
+      if (!state.works.length) return;
+
+      renderFilters();
+      renderGrid();
+      updateStats();
+      renderPalettePanel();
+      bindEvents();
+      checkWeChatStatus();
+    }
+
+    // ── 筛选器 ──
+
+    function renderFilters() {
+      const box = document.getElementById('filters');
+      const cats = [...new Set(state.works.map(w => w.category_label))];
+      cats.forEach(c => {
+        const btn = document.createElement('button');
+        btn.className = 'filter-btn';
+        btn.dataset.filter = c;
+        btn.textContent = c;
+        box.appendChild(btn);
+      });
+    }
+
+    // ── 卡片网格 ──
+
+    function renderGrid() {
+      const grid = document.getElementById('card-grid');
+      const list = state.filter === 'all'
+        ? state.works
+        : state.works.filter(w => w.category_label === state.filter);
+
+      grid.innerHTML = '';
+
+      list.forEach((w, i) => {
+        const score = calcScore(w);
+        const card = document.createElement('div');
+        card.className = 'card-item';
+        card.style.animationDelay = `${Math.min(i * 0.04, 0.6)}s`;
+        card.dataset.workId = w.id;
+
+        card.innerHTML = `
+          <div class="card-preview-wrap">
+            <img class="card-preview" src="${w.cover_png}" alt="${w.title}" loading="lazy">
+            <span class="card-count">${w.page_count} 张</span>
+            <div class="card-palette-bar" style="background:var(--accent)"></div>
+          </div>
+          <div class="card-meta-bar">
+            <div class="card-info">
+              <span class="card-name">${w.title}</span>
+              <span class="card-scenario">${w.category_label} · ${w.scenario_label}</span>
+            </div>
+            <div class="card-score">
+              <span class="card-score-star">★</span>
+              <span class="card-score-num">${score}</span>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openModal(w));
+        grid.appendChild(card);
+      });
+    }
+
+    function updateStats() {
+      document.getElementById('stat-works').textContent = state.works.length;
+      document.getElementById('stat-pages').textContent = state.works.reduce((s, w) => s + w.page_count, 0);
+      document.getElementById('stat-palettes').textContent = state.palettes.length || new Set(state.works.map(w => w.palette_id)).size;
+    }
+
+    // ── 配色面板 ──
+
+    function renderPalettePanel() {
+      const container = document.getElementById('palette-sections');
+      if (!state.palettes.length) {
+        container.innerHTML = '<p style="color:var(--fg-muted);font-size:0.8rem">配色数据未加载<br>请使用 preview_server.py 启动</p>';
+        return;
+      }
+
+      // 按 mode 分组
+      const dark = state.palettes.filter(p => p.mode === 'dark');
+      const light = state.palettes.filter(p => p.mode === 'light');
+
+      let html = '';
+
+      const renderSection = (label, palettes) => {
+        html += `<div class="palette-section-label">${label}</div><div class="palette-list">`;
+        palettes.forEach(p => {
+          html += `
+            <button class="palette-item" data-palette-id="${p.id}" title="${p.name} (${p.id})">
+              <div class="palette-swatch" style="background:${p.background};">
+                <span style="position:absolute;right:0;top:0;width:50%;height:100%;background:${p.accent};"></span>
+              </div>
+              <span class="palette-label">${p.name}</span>
+              <span class="palette-check">✓</span>
+            </button>
+          `;
+        });
+        html += '</div>';
+      };
+
+      renderSection('暗色系', dark);
+      renderSection('亮色系', light);
+
+      container.innerHTML = html;
+    }
+
+    function updatePaletteActive(paletteId) {
+      document.querySelectorAll('.palette-item').forEach(el => {
+        el.classList.toggle('active', el.dataset.paletteId === paletteId);
+      });
+    }
+
+    // ── 模态查看器 ──
+
+    function openModal(w) {
+      state.modalWork = w;
+      state.modalPage = 0;
+      state.modalPaletteId = w.palette_id;
+      state.modalMode = 'png';
+      state.modalSvgs = [];
+
+      updatePaletteActive(state.modalPaletteId);
+      showPage();
+      document.getElementById('modal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+
+      // 预加载当前配色的 SVG（后台）
+      preloadSvg(w.id, w.palette_id);
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.remove('open');
+      document.body.style.overflow = '';
+      state.modalWork = null;
+    }
+
+    function showPage() {
+      if (!state.modalWork) return;
+      const wrap = document.getElementById('modal-card');
+      const pages = state.modalWork.pages;
+
+      if (state.modalMode === 'svg' && state.modalSvgs.length > state.modalPage) {
+        // SVG 模式：直接渲染矢量图
+        wrap.innerHTML = `<div class="svg-frame">${state.modalSvgs[state.modalPage]}</div>`;
+      } else {
+        // PNG 模式：显示预渲染图片
+        const p = pages[state.modalPage];
+        if (p) {
+          wrap.innerHTML = `<img src="${p.png_url}" alt="">`;
+        }
+      }
+
+      document.getElementById('modal-counter').textContent =
+        `${state.modalPage + 1} / ${state.modalMode === 'svg' ? state.modalSvgs.length : pages.length}`;
+      document.getElementById('modal-title').textContent = state.modalWork.title;
+    }
+
+    function navModal(delta) {
+      if (!state.modalWork) return;
+      const total = state.modalMode === 'svg' ? state.modalSvgs.length : state.modalWork.pages.length;
+      const next = state.modalPage + delta;
+      if (next >= 0 && next < total) {
+        state.modalPage = next;
+        showPage();
+      }
+    }
+
+    // ── 按需渲染 ──
+
+    async function preloadSvg(topicId, paletteId) {
+      const cacheKey = `${topicId}__${paletteId}`;
+      if (state.renderCache[cacheKey]) {
+        // 已缓存
+        state.modalSvgs = state.renderCache[cacheKey];
+        state.modalMode = 'svg';
+        showPage();
+        return;
+      }
+
+      // 调用渲染 API
+      state.isRendering = true;
+      const wrap = document.getElementById('modal-card');
+      wrap.classList.add('loading');
+
+      try {
+        const resp = await fetch(`/api/render?topic_id=${topicId}&palette_id=${paletteId}`);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+
+        state.renderCache[cacheKey] = data.svgs;
+
+        // 仅当用户仍在查看同一主题 + 同一配色时才更新
+        if (state.modalWork && state.modalWork.id === topicId && state.modalPaletteId === paletteId) {
+          state.modalSvgs = data.svgs;
+          state.modalMode = 'svg';
+          showPage();
+        }
+      } catch (err) {
+        console.warn('SVG 渲染失败，保持 PNG 模式:', err);
+      } finally {
+        state.isRendering = false;
+        wrap.classList.remove('loading');
+      }
+    }
+
+    async function switchPalette(paletteId) {
+      if (!state.modalWork || state.isRendering) return;
+      if (paletteId === state.modalPaletteId && state.modalMode === 'svg') return;
+
+      state.modalPaletteId = paletteId;
+      state.modalPage = 0;
+      updatePaletteActive(paletteId);
+
+      // 加载新配色的 SVG
+      await preloadSvg(state.modalWork.id, paletteId);
+    }
+
+    // ── 事件绑定 ──
+
+    function bindEvents() {
+      // 筛选
+      document.getElementById('filters').addEventListener('click', e => {
+        if (!e.target.classList.contains('filter-btn')) return;
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        e.target.classList.add('active');
+        state.filter = e.target.dataset.filter;
+        renderGrid();
+      });
+
+      // 模态关闭
+      document.getElementById('modal-close').addEventListener('click', closeModal);
+      document.getElementById('modal-main').addEventListener('click', e => {
+        // 点击空白区域关闭（排除卡片和按钮）
+        if (e.target.id === 'modal-main') closeModal();
+      });
+
+      // 翻页
+      document.getElementById('modal-prev').addEventListener('click', e => { e.stopPropagation(); navModal(-1); });
+      document.getElementById('modal-next').addEventListener('click', e => { e.stopPropagation(); navModal(1); });
+
+      // 配色切换
+      document.getElementById('palette-sections').addEventListener('click', e => {
+        const item = e.target.closest('.palette-item');
+        if (!item) return;
+        switchPalette(item.dataset.paletteId);
+      });
+
+      // 发布按钮
+      document.getElementById('publish-btn').addEventListener('click', handlePublish);
+
+      // 键盘
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeModal();
+        if (e.key === 'ArrowLeft') navModal(-1);
+        if (e.key === 'ArrowRight') navModal(1);
+      });
+
+      // 触摸滑动
+      let touchX = 0;
+      const modal = document.getElementById('modal-main');
+      modal.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+      modal.addEventListener('touchend', e => {
+        const dx = e.changedTouches[0].clientX - touchX;
+        if (Math.abs(dx) > 50) navModal(dx > 0 ? -1 : 1);
+      }, { passive: true });
+    }
+
+    // ── 微信发布 ──
+
+    async function checkWeChatStatus() {
+      const dot = document.getElementById('publish-dot');
+      const text = document.getElementById('publish-status-text');
+      const btn = document.getElementById('publish-btn');
+
+      try {
+        const resp = await fetch('/api/publish/status');
+        const data = await resp.json();
+
+        if (data.connected) {
+          dot.className = 'publish-dot ok';
+          text.textContent = `微信已连接 (${data.appid})`;
+          state.wechatConnected = true;
+          btn.disabled = false;
+        } else {
+          dot.className = 'publish-dot err';
+          text.textContent = data.message || '微信未连接';
+          state.wechatConnected = false;
+          btn.disabled = true;
+        }
+      } catch {
+        dot.className = 'publish-dot err';
+        text.textContent = '服务器未响应';
+        btn.disabled = true;
+      }
+    }
+
+    async function handlePublish() {
+      if (!state.modalWork || state.isPublishing || !state.wechatConnected) return;
+
+      const work = state.modalWork;
+      const paletteId = state.modalPaletteId;
+      const paletteName = state.palettes.find(p => p.id === paletteId)?.name || paletteId;
+
+      // 确认对话框
+      const confirmed = confirm(
+        `确认发布为公众号「贴图」？\n\n` +
+        `主题：${work.title}\n` +
+        `配色：${paletteName}\n` +
+        `页数：${work.page_count} 张`
+      );
+      if (!confirmed) return;
+
+      // 进入发布状态
+      state.isPublishing = true;
+      const btn = document.getElementById('publish-btn');
+      const progress = document.getElementById('publish-progress');
+      btn.disabled = true;
+      btn.className = 'publish-btn publishing';
+      btn.textContent = '发布中...';
+      progress.innerHTML = '';
+
+      const addStep = (icon, text) => {
+        const step = document.createElement('div');
+        step.className = 'step';
+        step.innerHTML = `<span class="step-icon">${icon}</span><span>${text}</span>`;
+        progress.appendChild(step);
+        progress.scrollTop = progress.scrollHeight;
+      };
+
+      addStep('⏳', '渲染 + 发布贴图中...');
+
+      try {
+        const resp = await fetch('/api/publish', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            topic_id: work.id,
+            palette_id: paletteId,
+          }),
+        });
+
+        const data = await resp.json();
+
+        if (data.error) {
+          throw new Error(data.error);
+        }
+
+        // 显示步骤
+        progress.innerHTML = '';
+        (data.steps || []).forEach(s => addStep('✓', s));
+
+        btn.className = 'publish-btn success';
+        btn.textContent = '✓ 发布成功';
+
+        setTimeout(() => {
+          btn.className = 'publish-btn';
+          btn.textContent = '发布贴图';
+          btn.disabled = false;
+          state.isPublishing = false;
+        }, 4000);
+
+      } catch (err) {
+        addStep('✗', `失败: ${err.message}`);
+        btn.className = 'publish-btn error';
+        btn.textContent = '✗ 发布失败';
+
+        setTimeout(() => {
+          btn.className = 'publish-btn';
+          btn.textContent = '发布贴图';
+          btn.disabled = false;
+          state.isPublishing = false;
+        }, 3000);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

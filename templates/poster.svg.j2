@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ width }}" height="{{ height }}"
+     viewBox="0 0 {{ width }} {{ height }}">
+  {{ texture }}
+
+  <!-- ═══ 左侧 accent 色带（海报版式核心标志） ═══ -->
+  <rect x="0" y="0" width="22" height="{{ height }}" fill="{{ palette.accent }}"/>
+
+  <!-- 左侧色带内的竖排装饰文字（category_label 竖排，低透明度） -->
+  <text x="11" y="{{ height // 2 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.background }}" opacity="0.55"
+        text-anchor="middle" dominant-baseline="central"
+        writing-mode="tb" glyph-orientation-vertical="0"
+        letter-spacing=".18em">
+    {{ category_label }}
+  </text>
+
+  <!-- 背景装饰大字：右上角溢出幽灵字 -->
+  <text x="{{ width * 90 // 100 }}" y="{{ height * 26 // 100 }}"
+        font-family="{{ typo.title_family }}"
+        font-size="880" font-weight="700"
+        fill="{{ palette.foreground }}" opacity="0.04"
+        text-anchor="middle" dominant-baseline="central">
+    {{ bg_char }}
+  </text>
+
+  <!-- ═══ 分类标签框（border 样式） ═══ -->
+  {% set box_width = (category_label|length * typo.label_size + (category_label|length - 1) * typo.label_size * 0.24 + 48)|int %}
+  <rect x="72" y="80" width="{{ box_width }}" height="44"
+        fill="none" stroke="{{ palette.accent }}" stroke-width="1.5" rx="4"/>
+  <text x="{{ (72 + box_width / 2)|int }}" y="102"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}" letter-spacing=".24em"
+        text-anchor="middle" dominant-baseline="central">
+    {{ category_label }}
+  </text>
+
+  <!-- ═══ 主文案：大字左对齐排版 ═══ -->
+  {% for line_segments in headline_rich_lines %}
+  <text x="72" y="{{ 380 + loop.index0 * (typo.poster_headline * 1.26)|int }}"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ typo.poster_headline }}" font-weight="600"
+        fill="{{ palette.foreground }}"
+        letter-spacing=".02em">
+    {% for seg in line_segments %}
+    <tspan{% if seg.fill %} fill="{{ seg.fill }}"{% endif %}>{{ seg.text }}</tspan>
+    {% endfor %}
+  </text>
+  {% endfor %}
+
+  <!-- 琥珀色分割线 -->
+  <rect x="72" y="{{ 420 + headline_rich_lines|length * (typo.poster_headline * 1.26)|int }}"
+        width="88" height="7" rx="3.5" fill="{{ palette.accent }}"/>
+
+  <!-- 副文案 -->
+  {% for line in subline_lines %}
+  <text x="72" y="{{ 484 + headline_rich_lines|length * (typo.poster_headline * 1.26)|int + loop.index0 * (typo.subtitle_size * 1.55)|int }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.subtitle_size }}" font-weight="400"
+        fill="{{ palette.muted }}"
+        letter-spacing=".04em">
+    {{ line }}
+  </text>
+  {% endfor %}
+
+  <!-- 行动号召（若有） -->
+  {% if cta %}
+  <text x="72" y="{{ height - 190 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}"
+        letter-spacing=".14em">
+    {{ cta }}  →
+  </text>
+  {% endif %}
+
+  {% include '_footer.svg.j2' %}
+</svg>

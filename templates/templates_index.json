@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "templates": {
+    "cover": {
+      "file": "cover.svg.j2",
+      "label": "标准封面",
+      "description": "背景装饰大字 + 标题 + 强调色分割线 + 副标题 + 品牌行",
+      "slots": ["title", "subtitle", "category_label", "category_icon"]
+    },
+    "quote": {
+      "file": "quote.svg.j2",
+      "label": "居中金句",
+      "description": "巨型引号装饰 + 居中金句 + 出处署名",
+      "slots": ["quote_text", "author", "source"]
+    },
+    "content": {
+      "file": "content.svg.j2",
+      "label": "正文内容",
+      "description": "页面小标题 + 正文区域 + 要点列表",
+      "slots": ["heading", "body", "bullet_items"]
+    },
+    "closing": {
+      "file": "closing.svg.j2",
+      "label": "呼应收尾",
+      "description": "呼应封面的收尾金句 + 思考留白",
+      "slots": ["closing_text", "takeaway"]
+    },
+    "poster": {
+      "file": "poster.svg.j2",
+      "label": "居中海报",
+      "description": "居中大字排版主文案 + 行动号召",
+      "slots": ["headline", "subline", "cta"]
+    },
+    "data": {
+      "file": "data.svg.j2",
+      "label": "数据面板",
+      "description": "关键数字面板 + 标签说明",
+      "slots": ["heading", "data_items"]
+    }
+  }
+}

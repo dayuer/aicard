@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ width }}" height="{{ height }}"
+     viewBox="0 0 {{ width }} {{ height }}">
+  {{ texture }}
+
+  <!-- 背景装饰大字 -->
+  <text x="{{ width * 88 // 100 }}" y="{{ height * 38 // 100 }}"
+        font-family="{{ typo.title_family }}"
+        font-size="880" font-weight="700"
+        fill="{{ palette.foreground }}" opacity="0.04"
+        text-anchor="middle" dominant-baseline="central">
+    {{ bg_char }}
+  </text>
+
+  <!-- ═══ 顶部导航条 ═══ -->
+  <line x1="72" y1="92" x2="108" y2="92"
+        stroke="{{ palette.accent }}" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="98"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}" letter-spacing=".1em">
+    {{ nav_title }}
+  </text>
+  <text x="{{ width - 72 }}" y="98"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="400"
+        fill="{{ palette.muted }}" text-anchor="end" letter-spacing=".1em">
+    {{ page_type_label }}
+  </text>
+
+  <!-- ═══ 收尾金句（左对齐大字，支持高亮） ═══ -->
+  {% for line_segments in closing_rich_lines %}
+  <text x="72" y="{{ 480 + loop.index0 * (typo.quote_size * 1.6)|int }}"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ typo.quote_size }}" font-weight="500"
+        fill="{{ palette.foreground }}" letter-spacing=".02em">
+    {% for seg in line_segments %}
+    <tspan{% if seg.fill %} fill="{{ seg.fill }}"{% endif %}>{{ seg.text }}</tspan>
+    {% endfor %}
+  </text>
+  {% endfor %}
+
+  {% include '_footer.svg.j2' %}
+</svg>

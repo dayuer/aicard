@@ -1,0 +1,57 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "复盘四步法",
+      "subtitle": "复盘不是开检讨会 ——\n是从经验里挖出可复用的结构。",
+      "category_label": "方法论",
+      "brand_name": "AI CARD",
+      "topic_en": "Four-Step Review"
+    },
+    {
+      "type": "content",
+      "nav_title": "复 盘 四 步 法",
+      "page_type_label": "要 点",
+      "topic_en": "Four-Step Review",
+      "category_label": "方法论",
+      "heading_lines": [
+        "四个步骤，",
+        "让经验[[升级]]为方法"
+      ],
+      "bullet_items": [
+        "1. 还原事实：只描述发生了什么，不加评价",
+        "2. 评估结果：和预期比，实际差在哪",
+        "3. 归因分析：为什么会这样，根因是什么",
+        "4. 提炼规律：下次可复用的行动准则"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "复 盘 四 步 法",
+      "page_type_label": "要 点",
+      "topic_en": "Four-Step Review",
+      "category_label": "方法论",
+      "heading_lines": [
+        "复盘最常见的",
+        "[[三个误区]]"
+      ],
+      "bullet_items": [
+        "把复盘开成批斗会：找人背锅，不找结构原因",
+        "只复盘失败：成功的复盘同样关键",
+        "归因停在表象：「执行不到位」不是原因，是借口",
+        "复盘后无动作：洞察不落地等于零"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "复 盘 四 步 法",
+      "page_type_label": "收 尾",
+      "topic_en": "Four-Step Review",
+      "closing_lines": [
+        "上一次失败，",
+        "你有没有[[提炼]]出",
+        "可用的规律？"
+      ]
+    }
+  ]
+}

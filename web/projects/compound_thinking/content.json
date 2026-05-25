@@ -1,0 +1,52 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "复利思维",
+      "subtitle": "1% 的进步，365 天是什么？——\n答案会让你放下完美主义。",
+      "category_label": "知识管理",
+      "brand_name": "AI CARD",
+      "topic_en": "Compound Thinking"
+    },
+    {
+      "type": "data",
+      "nav_title": "复 利 思 维",
+      "page_type_label": "数 据",
+      "topic_en": "Compound Thinking",
+      "category_label": "知识管理",
+      "heading": "时间是复利最好的朋友",
+      "data_items": [
+        {
+          "value": "37.8x",
+          "label": "每天进步 1% 的结果",
+          "desc": "1.01³⁶⁵ 约等于 37.78，一年后是原来的37倍"
+        },
+        {
+          "value": "0.03x",
+          "label": "每天退步 1% 的结果",
+          "desc": "0.99³⁶⁵ 约等于 0.026，一年后几乎归零"
+        },
+        {
+          "value": "10年",
+          "label": "复利效应真正显现",
+          "desc": "前5年感觉无聊，后5年让人瞠目结舌"
+        },
+        {
+          "value": "Day 1",
+          "label": "启动摩擦决定成败",
+          "desc": "没有第一天的开始，就没有第365天的复利"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "复 利 思 维",
+      "page_type_label": "收 尾",
+      "topic_en": "Compound Thinking",
+      "closing_lines": [
+        "你今天的 1%，",
+        "[[值得]]被认真对待吗？"
+      ]
+    }
+  ]
+}

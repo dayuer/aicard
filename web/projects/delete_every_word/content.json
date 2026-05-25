@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "type": "quote",
+      "quote_lines": [
+        "我没时间写短信，",
+        "所以写了一封[[长信]]。"
+      ],
+      "author": "帕斯卡尔（Pascal）",
+      "source": "法国数学家、哲学家",
+      "topic_en": "Kill Every Unnecessary Word",
+      "category_label": "写作/表达"
+    },
+    {
+      "type": "content",
+      "nav_title": "删 掉 多 余 的 词",
+      "page_type_label": "要 点",
+      "topic_en": "Kill Every Unnecessary Word",
+      "category_label": "写作/表达",
+      "heading_lines": [
+        "如何删减写作？",
+        "[[四个原则]]。"
+      ],
+      "bullet_items": [
+        "每一个词都要为意思服务，装饰词直接删",
+        "用动词代替名词短语，句子立刻有力",
+        "一句话只传递一个意思，不要贪心",
+        "读出声，卡顿的地方就是需要砍的地方"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "删 掉 多 余 的 词",
+      "page_type_label": "收 尾",
+      "topic_en": "Kill Every Unnecessary Word",
+      "category_label": "写作/表达",
+      "closing_lines": [
+        "你的文章，",
+        "[[删掉一半]]还能读懂吗？"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AI Card 封面模板 — cover_standard
+  规格：1080 × 1440 px（3:4 竖版）
+  
+  占位符说明（Jinja2 语法）：
+    {{ texture }}       — 三层纹理 SVG 代码（由 design_system.generate_texture_svg() 生成）
+    {{ bg_color }}       — 背景色
+    {{ fg_color }}       — 前景文字色
+    {{ accent_color }}   — 强调色
+    {{ muted_color }}    — 辅助色
+    {{ title }}          — 卡片主标题（通常 2~4 个汉字）
+    {{ subtitle }}       — 副标题/一句话概括
+    {{ category_label }} — 分类标签（如「思维模型」）
+    {{ scenario_label }} — 场景标签（如「概念解读」）
+    {{ brand_name }}     — 品牌名（默认 "AI CARD"）
+    {{ page_number }}    — 当前页码
+    {{ total_pages }}    — 总页数
+    {{ title_font }}     — 标题字体族
+    {{ body_font }}      — 正文字体族
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <!-- ===== 背景三层纹理 ===== -->
+  {{ texture }}
+  
+  <!-- ===== 背景装饰大字 ===== -->
+  <text x="540" y="620"
+        font-family="{{ title_font }}"
+        font-size="660" font-weight="700"
+        fill="{{ fg_color }}" opacity="0.07"
+        text-anchor="middle" dominant-baseline="central"
+        letter-spacing="-0.02em">{{ title }}</text>
+
+  <!-- ===== 分类标签行 ===== -->
+  <text x="120" y="320"
+        font-family="{{ body_font }}"
+        font-size="27" font-weight="600"
+        fill="{{ muted_color }}"
+        letter-spacing="0.32em">{{ category_label }}  ·  {{ scenario_label }}</text>
+
+  <!-- ===== 主标题 ===== -->
+  <text x="120" y="640"
+        font-family="{{ title_font }}"
+        font-size="158" font-weight="700"
+        fill="{{ fg_color }}"
+        letter-spacing="-0.01em"
+        line-height="1.04">{{ title }}</text>
+
+  <!-- ===== 强调色分割线 ===== -->
+  <rect x="120" y="700" width="128" height="8" rx="4"
+        fill="{{ accent_color }}"/>
+
+  <!-- ===== 副标题描述 ===== -->
+  <text x="120" y="790"
+        font-family="{{ body_font }}"
+        font-size="40" font-weight="400"
+        fill="{{ muted_color }}"
+        letter-spacing="0.04em">{{ subtitle }}</text>
+
+  <!-- ===== 底部品牌行 ===== -->
+  <g transform="translate(0, 0)">
+    <!-- 品牌圆点 + 名称 -->
+    <circle cx="129" cy="1370" r="4.5" fill="{{ accent_color }}"/>
+    <text x="148" y="1377"
+          font-family="{{ body_font }}"
+          font-size="21" font-weight="600"
+          fill="{{ muted_color }}"
+          letter-spacing="0.2em">{{ brand_name }}</text>
+    <!-- 页码 -->
+    <text x="960" y="1377"
+          font-family="{{ body_font }}"
+          font-size="21" font-weight="600"
+          fill="{{ muted_color }}"
+          text-anchor="end"
+          font-variant-numeric="tabular-nums">{{ page_number }} / {{ total_pages }}</text>
+  </g>
+</svg>

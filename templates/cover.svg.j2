@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ width }}" height="{{ height }}"
+     viewBox="0 0 {{ width }} {{ height }}">
+  {{ texture }}
+
+  <!-- 背景装饰大字：右上角溢出裁切，只露出左半部分 -->
+  <text x="{{ width * 88 // 100 }}" y="{{ height * 28 // 100 }}"
+        font-family="{{ typo.title_family }}"
+        font-size="880" font-weight="700"
+        fill="{{ palette.foreground }}" opacity="0.055"
+        text-anchor="middle" dominant-baseline="central">
+    {{ bg_char }}
+  </text>
+
+  <!-- 顶部：品牌 · 分类 -->
+  <text x="72" y="108"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}" letter-spacing=".12em">
+    {{ brand_name }}  ·  {{ category_label }}
+  </text>
+
+  <!-- 主标题（下沉到画面 55% 处） -->
+  {% for line in title_lines %}
+  <text x="72" y="{{ 760 + loop.index0 * (title_size * 1.08)|int }}"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ title_size }}" font-weight="700"
+        fill="{{ palette.foreground }}" letter-spacing="-.02em">
+    {{ line }}
+  </text>
+  {% endfor %}
+
+  <!-- 琥珀分割线 -->
+  <rect x="72" y="{{ 790 + title_lines|length * (title_size * 1.08)|int }}"
+        width="88" height="7" rx="3.5" fill="{{ palette.accent }}"/>
+
+  <!-- 副标题 -->
+  {% for line in subtitle_lines %}
+  <text x="72" y="{{ 852 + title_lines|length * (title_size * 1.08)|int + loop.index0 * (typo.subtitle_size * 1.6)|int }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.subtitle_size }}" font-weight="400"
+        fill="{{ palette.muted }}" letter-spacing=".02em">
+    {{ line }}
+  </text>
+  {% endfor %}
+
+  {% include '_footer.svg.j2' %}
+</svg>

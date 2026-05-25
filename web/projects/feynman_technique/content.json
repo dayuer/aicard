@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "type": "quote",
+      "quote_lines": [
+        "如果你不能[[简单地解释]]，",
+        "说明你还没真正理解。"
+      ],
+      "author": "理查德·费曼",
+      "source": "诺贝尔物理学奖得主",
+      "topic_en": "Feynman Technique",
+      "category_label": "学习方法"
+    },
+    {
+      "type": "content",
+      "nav_title": "费 曼 学 习 法",
+      "page_type_label": "要 点",
+      "topic_en": "Feynman Technique",
+      "category_label": "学习方法",
+      "heading_lines": [
+        "四步学会任何东西，",
+        "用[[教]]来检验懂没懂"
+      ],
+      "bullet_items": [
+        "1. 选一个概念，写下你的理解",
+        "2. 用最简单的话解释给外行人听",
+        "3. 卡壳的地方就是还没真正理解的地方",
+        "4. 回头补漏，再简化，直到真的清楚"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "费 曼 学 习 法",
+      "page_type_label": "收 尾",
+      "topic_en": "Feynman Technique",
+      "closing_lines": [
+        "你「懂」的那个东西，",
+        "能用[[一句话]]说清楚吗？"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ width }}" height="{{ height }}"
+     viewBox="0 0 {{ width }} {{ height }}">
+  {{ texture }}
+
+  <!-- ═══ 顶部导航条 ═══ -->
+  <!-- 左侧：前导横线 + 主题名 -->
+  <line x1="72" y1="92" x2="108" y2="92"
+        stroke="{{ palette.accent }}" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="98"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}" letter-spacing=".1em">
+    {{ nav_title }}
+  </text>
+  <!-- 右侧：页面类型标签 -->
+  <text x="{{ width - 72 }}" y="98"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="400"
+        fill="{{ palette.muted }}" text-anchor="end" letter-spacing=".1em">
+    {{ page_type_label }}
+  </text>
+
+  <!-- ═══ 引导语（衬线大字，支持高亮） ═══ -->
+  {% for line_segments in heading_rich_lines %}
+  <text x="72" y="{{ 420 + loop.index0 * (typo.quote_size * 1.52)|int }}"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ typo.quote_size }}" font-weight="700"
+        fill="{{ palette.foreground }}" letter-spacing="-.01em">
+    {% for seg in line_segments %}
+    <tspan{% if seg.fill %} fill="{{ seg.fill }}"{% endif %}>{{ seg.text }}</tspan>
+    {% endfor %}
+  </text>
+  {% endfor %}
+
+  <!-- ═══ 菱形要点列表 ═══ -->
+  {% set bullet_start_y = 420 + heading_rich_lines|length * (typo.quote_size * 1.52)|int + 60 %}
+  {% for item in bullet_items %}
+  <!-- 菱形标记 -->
+  <polygon points="86,{{ bullet_start_y + loop.index0 * 80 - 7 }} 93,{{ bullet_start_y + loop.index0 * 80 }} 86,{{ bullet_start_y + loop.index0 * 80 + 7 }} 79,{{ bullet_start_y + loop.index0 * 80 }}"
+           fill="{{ palette.accent }}"/>
+  <text x="114" y="{{ bullet_start_y + loop.index0 * 80 + 6 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="34" font-weight="400"
+        fill="{{ palette.foreground }}" opacity="0.92">
+    {{ item }}
+  </text>
+  {% endfor %}
+
+  {% include '_footer.svg.j2' %}
+</svg>

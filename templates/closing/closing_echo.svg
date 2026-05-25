@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AI Card 收尾模板 — closing_echo
+  规格：1080 × 1440 px（3:4 竖版）
+  
+  设计理念：呼应封面，用简短的金句收尾。
+  
+  占位符：
+    {{ texture }}        — 三层纹理
+    {{ fg_color }}        — 前景色
+    {{ accent_color }}    — 强调色
+    {{ muted_color }}     — 辅助色
+    {{ closing_text }}    — 收尾金句
+    {{ title }}           — 原始主题标题（呼应封面）
+    {{ brand_name }}      — 品牌名
+    {{ page_number }}     — 页码
+    {{ total_pages }}     — 总页数
+    {{ title_font }}      — 标题字体族
+    {{ body_font }}       — 正文字体族
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <!-- ===== 背景三层纹理 ===== -->
+  {{ texture }}
+
+  <!-- ===== 背景装饰大字（呼应封面） ===== -->
+  <text x="540" y="620"
+        font-family="{{ title_font }}"
+        font-size="660" font-weight="700"
+        fill="{{ fg_color }}" opacity="0.04"
+        text-anchor="middle" dominant-baseline="central">{{ title }}</text>
+
+  <!-- ===== 主体收尾文案 ===== -->
+  <foreignObject x="120" y="520" width="840" height="400">
+    <div xmlns="http://www.w3.org/1999/xhtml"
+         style="font-family: {{ title_font }};
+                font-size: 64px;
+                font-weight: 600;
+                line-height: 1.56;
+                color: {{ fg_color }};
+                letter-spacing: 0.02em;
+                text-align: center;">{{ closing_text }}</div>
+  </foreignObject>
+
+  <!-- ===== 强调色分割线（居中） ===== -->
+  <rect x="476" y="960" width="128" height="6" rx="3"
+        fill="{{ accent_color }}"/>
+
+  <!-- ===== 主题标题回顾（小字） ===== -->
+  <text x="540" y="1030"
+        font-family="{{ body_font }}"
+        font-size="30" font-weight="400"
+        fill="{{ muted_color }}"
+        text-anchor="middle"
+        letter-spacing="0.16em">{{ title }}</text>
+
+  <!-- ===== 底部品牌行 ===== -->
+  <g>
+    <circle cx="129" cy="1370" r="4.5" fill="{{ accent_color }}"/>
+    <text x="148" y="1377"
+          font-family="{{ body_font }}"
+          font-size="21" font-weight="600"
+          fill="{{ muted_color }}"
+          letter-spacing="0.2em">{{ brand_name }}</text>
+    <text x="960" y="1377"
+          font-family="{{ body_font }}"
+          font-size="21" font-weight="600"
+          fill="{{ muted_color }}"
+          text-anchor="end"
+          font-variant-numeric="tabular-nums">{{ page_number }} / {{ total_pages }}</text>
+  </g>
+</svg>

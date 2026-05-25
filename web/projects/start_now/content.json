@@ -1,0 +1,36 @@
+{
+  "pages": [
+    {
+      "type": "poster",
+      "headline_lines": [
+        "现在就[[开始]]"
+      ],
+      "subline": "不是准备好了再开始，是开始了才能准备好。",
+      "cta": "打开一个空文档，写下第一行",
+      "topic_en": "Start Now",
+      "category_label": "行动力"
+    },
+    {
+      "type": "poster",
+      "headline_lines": [
+        "[[完美]]是",
+        "拖延的借口"
+      ],
+      "subline": "完美主义不是高标准，是用高标准为不行动服务。",
+      "cta": "先发布一个不完美的版本，再迭代",
+      "topic_en": "Start Now",
+      "category_label": "行动力"
+    },
+    {
+      "type": "poster",
+      "headline_lines": [
+        "[[行动]]",
+        "比计划重要"
+      ],
+      "subline": "你做的每一个微小动作，都比再想一遍有价值。",
+      "cta": "今天完成一件事，哪怕只有5分钟",
+      "topic_en": "Start Now",
+      "category_label": "行动力"
+    }
+  ]
+}

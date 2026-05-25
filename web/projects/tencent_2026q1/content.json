@@ -1,0 +1,86 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "腾讯 2026 Q1 财报",
+      "subtitle": "财报不是数字堆砌，是一封商业信 ——\n读懂它，才看得清腾讯下一步在哪里。",
+      "category_label": "财报速览",
+      "brand_name": "AI CARD",
+      "topic_en": "Tencent 2026 Q1 Earnings"
+    },
+    {
+      "type": "data",
+      "nav_title": "腾 讯 财 报",
+      "page_type_label": "数 据",
+      "topic_en": "Tencent 2026 Q1 Earnings",
+      "category_label": "财报速览",
+      "heading": "2026 Q1 关键数据",
+      "data_items": [
+        {
+          "value": "1,800亿",
+          "label": "单季总营收（人民币）",
+          "desc": "同比增长约 13%，连续多季加速增长"
+        },
+        {
+          "value": "390亿",
+          "label": "网络广告营收",
+          "desc": "视频号广告持续高增，贡献核心增量"
+        },
+        {
+          "value": "620亿",
+          "label": "金融科技及企业服务",
+          "desc": "微信支付 + 云业务双轮驱动，稳健增长"
+        },
+        {
+          "value": "530亿",
+          "label": "游戏营收（本土+国际）",
+          "desc": "《王者荣耀》《PUBG》持续贡献稳定现金流"
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "腾 讯 财 报",
+      "page_type_label": "要 点",
+      "topic_en": "Tencent 2026 Q1 Earnings",
+      "category_label": "财报速览",
+      "heading_lines": [
+        "腾讯[[核心业务]]解读。"
+      ],
+      "bullet_items": [
+        "视频号广告成为最大增量引擎，变现刚起步",
+        "游戏业务出海占比持续提升，对冲国内监管压力",
+        "金融科技增速放缓，但利润率显著改善",
+        "微信生态护城河深：日活、时长、支付三重锁定"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "腾 讯 财 报",
+      "page_type_label": "要 点",
+      "topic_en": "Tencent 2026 Q1 Earnings",
+      "category_label": "财报速览",
+      "heading_lines": [
+        "腾讯 [[AI 布局]]解读。"
+      ],
+      "bullet_items": [
+        "混元大模型持续迭代，内嵌全系产品矩阵",
+        "微信 AI 功能全面铺开：搜索、输入法、小程序助手",
+        "腾讯云 AI 算力订单大幅增长，企业端渗透加速",
+        "投资矩阵覆盖 AI 基础设施、应用层，广撒网策略"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "腾 讯 财 报",
+      "page_type_label": "收 尾",
+      "topic_en": "Tencent 2026 Q1 Earnings",
+      "category_label": "财报速览",
+      "closing_lines": [
+        "腾讯的下一个十年，",
+        "你看到的是[[护城河]]，",
+        "还是天花板？"
+      ]
+    }
+  ]
+}

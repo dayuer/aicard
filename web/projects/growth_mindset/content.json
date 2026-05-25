@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "成长型思维",
+      "subtitle": "失败是终点，还是数据？——\n答案决定你是哪种人。",
+      "category_label": "认知科学",
+      "brand_name": "AI CARD",
+      "topic_en": "Growth Mindset"
+    },
+    {
+      "type": "data",
+      "nav_title": "成 长 型 思 维",
+      "page_type_label": "数 据",
+      "topic_en": "Growth Mindset",
+      "category_label": "认知科学",
+      "heading": "固定型 vs 成长型，差在哪",
+      "data_items": [
+        {
+          "value": "天赋论",
+          "label": "固定型：能力是天生的",
+          "desc": "vs 成长型：能力是练出来的"
+        },
+        {
+          "value": "逃避难",
+          "label": "固定型：避开挑战保护自尊",
+          "desc": "vs 成长型：主动拥抱困难以获得成长"
+        },
+        {
+          "value": "放弃快",
+          "label": "固定型：遇挫即认定「我不行」",
+          "desc": "vs 成长型：把失败看作可改进的反馈"
+        },
+        {
+          "value": "恐批评",
+          "label": "固定型：把批评当攻击",
+          "desc": "vs 成长型：把批评当数据，拿来用"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "成 长 型 思 维",
+      "page_type_label": "收 尾",
+      "topic_en": "Growth Mindset",
+      "closing_lines": [
+        "你上一次失败，",
+        "有没有[[问过自己]]，",
+        "能从中学到什么？"
+      ]
+    }
+  ]
+}

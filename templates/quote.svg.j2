@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ width }}" height="{{ height }}"
+     viewBox="0 0 {{ width }} {{ height }}">
+  {{ texture }}
+
+  <!-- 背景装饰：巨型开引号，右下角低透明度压底 -->
+  <text x="{{ width * 62 // 100 }}" y="{{ height * 88 // 100 }}"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ typo.quote_mark_size }}" font-weight="700"
+        fill="{{ palette.accent }}" opacity="0.06"
+        text-anchor="middle" dominant-baseline="central">
+    &#x201C;
+  </text>
+
+  <!-- 顶部：分类标签行 -->
+  <text x="72" y="108"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.label_size }}" font-weight="600"
+        fill="{{ palette.accent }}" letter-spacing=".32em">
+    {{ category_label }}
+  </text>
+
+  <!-- 引言主体：左对齐大字，上移至视觉中心 -->
+  {% for line_segments in quote_rich_lines %}
+  <text x="72" y="{{ 380 + loop.index0 * (typo.quote_size * 1.62)|int }}"
+        font-family="{{ typo.title_family }}"
+        font-size="{{ typo.quote_size }}" font-weight="500"
+        fill="{{ palette.foreground }}" letter-spacing=".02em">
+    {% for seg in line_segments %}
+    <tspan{% if seg.fill %} fill="{{ seg.fill }}"{% endif %}>{{ seg.text }}</tspan>
+    {% endfor %}
+  </text>
+  {% endfor %}
+
+  <!-- 琥珀色分割线 -->
+  <rect x="72" y="{{ 420 + quote_rich_lines|length * (typo.quote_size * 1.62)|int }}"
+        width="72" height="6" rx="3" fill="{{ palette.accent }}"/>
+
+  <!-- 出处署名 -->
+  <text x="72" y="{{ 478 + quote_rich_lines|length * (typo.quote_size * 1.62)|int }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.subtitle_size }}" font-weight="400"
+        fill="{{ palette.muted }}" letter-spacing=".04em">
+    — {{ author }}{% if source %}  ·  {{ source }}{% endif %}
+  </text>
+
+  {% include '_footer.svg.j2' %}
+</svg>

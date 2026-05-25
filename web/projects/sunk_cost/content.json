@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "type": "poster",
+      "headline_lines": [
+        "不能因为[[已经投入]]，",
+        "就继续错下去。"
+      ],
+      "subline": "沉没成本不是理由。已经花出去的时间、金钱和精力，都回不来了。",
+      "cta": "停下来，是一种勇气",
+      "topic_en": "Sunk Cost Fallacy",
+      "category_label": "决策"
+    },
+    {
+      "type": "poster",
+      "headline_lines": [
+        "过去的错误",
+        "[[不算数]]。"
+      ],
+      "subline": "决策看的是未来，不是你已经付出了多少。沉没的永远沉没。",
+      "cta": "用明天的逻辑做今天的决定",
+      "topic_en": "Sunk Cost Fallacy",
+      "category_label": "决策"
+    },
+    {
+      "type": "closing",
+      "nav_title": "沉 没 成 本",
+      "page_type_label": "收 尾",
+      "topic_en": "Sunk Cost Fallacy",
+      "category_label": "决策",
+      "closing_lines": [
+        "你还在坚持，",
+        "是因为值得，",
+        "还是因为[[已经花了]]？"
+      ]
+    }
+  ]
+}

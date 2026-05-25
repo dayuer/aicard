@@ -1,0 +1,74 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "二阶思维",
+      "subtitle": "大多数人只思考到第一层 ——\n而代价，往往藏在第二层。",
+      "category_label": "决策思维",
+      "brand_name": "AI CARD",
+      "topic_en": "Second-Order Thinking"
+    },
+    {
+      "type": "content",
+      "nav_title": "二 阶 思 维",
+      "page_type_label": "要 点",
+      "topic_en": "Second-Order Thinking",
+      "category_label": "决策思维",
+      "heading_lines": [
+        "什么是",
+        "[[二阶效应]]？"
+      ],
+      "bullet_items": [
+        "一阶：这个决定会产生什么直接结果？",
+        "二阶：这个结果之后，还会发生什么？",
+        "大多数副作用都活在二阶甚至三阶",
+        "「然后呢？然后呢？」是最廉价的战略工具"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "二 阶 思 维",
+      "page_type_label": "要 点",
+      "topic_en": "Second-Order Thinking",
+      "category_label": "决策思维",
+      "heading_lines": [
+        "一阶陷阱的",
+        "[[三种形态]]"
+      ],
+      "bullet_items": [
+        "短期利好 → 长期代价（止痛药式决策）",
+        "局部最优 → 全局最差（囚徒困境）",
+        "显性收益 → 隐性损耗（拆东墙补西墙）",
+        "每一个「见效快」背后都藏着账单"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "二 阶 思 维",
+      "page_type_label": "要 点",
+      "topic_en": "Second-Order Thinking",
+      "category_label": "决策思维",
+      "heading_lines": [
+        "如何[[训练]]",
+        "二阶思维？"
+      ],
+      "bullet_items": [
+        "用时间轴拉伸：6个月后、3年后会怎样？",
+        "换立场思考：对方的对方会怎么反应？",
+        "刻意列出「我不希望发生的事」",
+        "少问「有没有好处」，多问「会不会反噬」"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "二 阶 思 维",
+      "page_type_label": "收 尾",
+      "topic_en": "Second-Order Thinking",
+      "closing_lines": [
+        "你做的这个决定，",
+        "[[三年后]]，你还会",
+        "认为它是对的吗？"
+      ]
+    }
+  ]
+}

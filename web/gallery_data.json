@@ -1,0 +1,92 @@
+[
+  {
+    "id": "antifragile",
+    "title": "反脆弱",
+    "title_en": "Antifragile",
+    "category_id": "mental_model",
+    "category_label": "思维模型",
+    "category_icon": "🧠",
+    "scenario_label": "概念解读",
+    "palette_id": "dark_ember",
+    "page_count": 4,
+    "cover_png": "projects/antifragile/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/antifragile/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/antifragile/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/antifragile/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/antifragile/exports/page_04.png",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "first_principles",
+    "title": "第一性原理",
+    "title_en": "First Principles Thinking",
+    "category_id": "mental_model",
+    "category_label": "思维模型",
+    "category_icon": "🧠",
+    "scenario_label": "概念解读",
+    "palette_id": "dark_amber",
+    "page_count": 3,
+    "cover_png": "projects/first_principles/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/first_principles/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/first_principles/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/first_principles/exports/page_03.png",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "id": "flywheel_effect",
+    "title": "飞轮效应",
+    "title_en": "Flywheel Effect",
+    "category_id": "business",
+    "category_label": "商业",
+    "category_icon": "📊",
+    "scenario_label": "机制图解",
+    "palette_id": "dark_amber",
+    "page_count": 5,
+    "cover_png": "projects/flywheel_effect/exports/page_01.png",
+    "pages": [
+      {
+        "png_url": "projects/flywheel_effect/exports/page_01.png",
+        "index": 1
+      },
+      {
+        "png_url": "projects/flywheel_effect/exports/page_02.png",
+        "index": 2
+      },
+      {
+        "png_url": "projects/flywheel_effect/exports/page_03.png",
+        "index": 3
+      },
+      {
+        "png_url": "projects/flywheel_effect/exports/page_04.png",
+        "index": 4
+      },
+      {
+        "png_url": "projects/flywheel_effect/exports/page_05.png",
+        "index": 5
+      }
+    ]
+  }
+]

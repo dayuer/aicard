@@ -1,0 +1,74 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "飞轮效应",
+      "subtitle": "飞轮是怎么转起来的？——\n没有单一决定，只有持续的动量积累。",
+      "category_label": "商业思维",
+      "brand_name": "AI CARD",
+      "topic_en": "Flywheel Effect"
+    },
+    {
+      "type": "content",
+      "nav_title": "飞 轮 效 应",
+      "page_type_label": "要 点",
+      "topic_en": "Flywheel Effect",
+      "category_label": "商业思维",
+      "heading_lines": [
+        "机制一：[[用户体验]]",
+        "是飞轮的起点"
+      ],
+      "bullet_items": [
+        "更好的体验 → 更多用户涌入",
+        "亚马逊：低价 + 快速 = 用户信任",
+        "信任本身是护城河，不可轻易复制",
+        "飞轮起转靠的是体验，而非广告"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "飞 轮 效 应",
+      "page_type_label": "要 点",
+      "topic_en": "Flywheel Effect",
+      "category_label": "商业思维",
+      "heading_lines": [
+        "机制二：[[规模]]",
+        "降低成本"
+      ],
+      "bullet_items": [
+        "用户增加 → 卖家增加 → 品类更丰富",
+        "规模摊薄固定成本，价格持续下降",
+        "更低价格吸引更多用户，形成闭环",
+        "每一圈都让竞争对手更难追"
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "飞 轮 效 应",
+      "page_type_label": "要 点",
+      "topic_en": "Flywheel Effect",
+      "category_label": "商业思维",
+      "heading_lines": [
+        "机制三：[[动量]]",
+        "才是真正的护城河"
+      ],
+      "bullet_items": [
+        "飞轮一旦高速转动，停下来比转起来难",
+        "AWS 利润反哺零售，飞轮越转越重",
+        "不要问「怎么赢」，要问「怎么让轮子加速」",
+        "耐心是飞轮策略的必要成本"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "飞 轮 效 应",
+      "page_type_label": "收 尾",
+      "topic_en": "Flywheel Effect",
+      "closing_lines": [
+        "你在推的那个飞轮，",
+        "今天有没有转得",
+        "比昨天[[快一点]]？"
+      ]
+    }
+  ]
+}

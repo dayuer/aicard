@@ -1,0 +1,70 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "英伟达财报",
+      "subtitle": "816 亿美元的 AI 王座：\n狂飙的卖铲人，正在挑战重力极限。",
+      "category_label": "财报速览",
+      "brand_name": "AI CARD",
+      "topic_en": "NVIDIA FY2027 Q1 Earnings"
+    },
+    {
+      "type": "data",
+      "nav_title": "英 伟 达 财 报",
+      "page_type_label": "数 据",
+      "topic_en": "NVIDIA FY2027 Q1 Earnings",
+      "category_label": "财报速览",
+      "heading": "无视重力的数字帝国",
+      "data_items": [
+        {
+          "value": "816亿",
+          "label": "Q1 营业收入 (USD)",
+          "desc": "同比暴增 85%，环比增长 20%"
+        },
+        {
+          "value": "752亿",
+          "label": "数据中心营收 (USD)",
+          "desc": "占总收入 92%，同比暴增 92%"
+        },
+        {
+          "value": "25倍",
+          "label": "季度股利上调",
+          "desc": "分红由每股 $0.01 提高到 $0.25"
+        },
+        {
+          "value": "910亿",
+          "label": "Q2 营收展望 (USD)",
+          "desc": "无惧中国限制，环比将再增 11%"
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "nav_title": "英 伟 达 财 报",
+      "page_type_label": "要 点",
+      "topic_en": "NVIDIA FY2027 Q1 Earnings",
+      "category_label": "财报速览",
+      "heading_lines": [
+        "透视 AI 帝国的[[三大增长极]]。"
+      ],
+      "bullet_items": [
+        "数据中心计算：604 亿美元狂揽全球算力需求",
+        "数据中心网络：148 亿美元，Spectrum-X 方案增长 199%",
+        "巨额股东回报：季度派200亿，新增 800亿回购授权不设限",
+        "纯粹增长神话：在不假设中国区算力前提下仍超预期"
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "英 伟 达 财 报",
+      "page_type_label": "收 尾",
+      "topic_en": "NVIDIA FY2027 Q1 Earnings",
+      "category_label": "财报速览",
+      "closing_lines": [
+        "当AI的黄金时代降临，",
+        "买水人不仅富甲一方，",
+        "还掌握了[[通往未来的钥匙]]。"
+      ]
+    }
+  ]
+}

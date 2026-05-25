@@ -1,0 +1,35 @@
+  <!-- ═══ 统一页脚（宪法条款 §3：所有页面必须使用此组件） ═══ -->
+  <!-- 分隔线 -->
+  <line x1="72" y1="{{ height - 148 }}" x2="{{ width - 72 }}" y2="{{ height - 148 }}"
+        stroke="{{ palette.muted }}" stroke-width="0.5" opacity="0.35"/>
+  <!-- 分类 · 英文名 -->
+  {% if category_label and topic_en %}
+  <text x="72" y="{{ height - 114 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.brand_size }}" font-weight="400"
+        fill="{{ palette.muted }}" letter-spacing=".04em">
+    {{ category_label }}  ·  {{ topic_en }}
+  </text>
+  {% elif topic_en %}
+  <text x="72" y="{{ height - 114 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.brand_size }}" font-weight="400"
+        fill="{{ palette.muted }}" letter-spacing=".04em" font-style="italic">
+    {{ topic_en }}
+  </text>
+  {% endif %}
+  <!-- 品牌 + 页码 -->
+  <circle cx="72" cy="{{ height - 72 }}" r="4.5" fill="{{ palette.accent }}"/>
+  <text x="90" y="{{ height - 66 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.brand_size }}" font-weight="600"
+        fill="{{ palette.muted }}" letter-spacing=".2em">
+    AI CARD
+  </text>
+  <text x="{{ width - 72 }}" y="{{ height - 66 }}"
+        font-family="{{ typo.body_family }}"
+        font-size="{{ typo.brand_size }}" font-weight="600"
+        fill="{{ palette.muted }}" text-anchor="end"
+        font-variant-numeric="tabular-nums">
+    {{ page_label }}
+  </text>

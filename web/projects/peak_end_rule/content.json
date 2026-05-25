@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "type": "cover",
+      "title": "峰终定律",
+      "subtitle": "你记住的不是全程，\n是高峰和结尾。",
+      "category_label": "行为经济学",
+      "brand_name": "AI CARD",
+      "topic_en": "Peak-End Rule"
+    },
+    {
+      "type": "data",
+      "nav_title": "峰 终 定 律",
+      "page_type_label": "数 据",
+      "topic_en": "Peak-End Rule",
+      "category_label": "行为经济学",
+      "heading": "记忆是被剪辑过的幻觉",
+      "data_items": [
+        {
+          "value": "峰值",
+          "label": "决定体验记忆",
+          "desc": "最强烈的时刻（好或坏）主导整体印象"
+        },
+        {
+          "value": "结尾",
+          "label": "同样权重极高",
+          "desc": "最后体验决定你是否「值得」"
+        },
+        {
+          "value": "忽略",
+          "label": "过程时长被无视",
+          "desc": "持续时间对记忆几乎无影响（时长忽略效应）"
+        },
+        {
+          "value": "3x",
+          "label": "改善结尾的 ROI",
+          "desc": "同等投入改善结尾，比改善中段记忆提升高3倍"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "nav_title": "峰 终 定 律",
+      "page_type_label": "收 尾",
+      "topic_en": "Peak-End Rule",
+      "closing_lines": [
+        "你最近一次",
+        "让人印象深刻的体验，",
+        "结尾是[[惊喜]]还是将就？"
+      ]
+    }
+  ]
+}
